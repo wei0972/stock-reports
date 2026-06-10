@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MU 美光科技 基本面分析報告 2026-06-10</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --text: #1a202c;
+    --muted: #718096;
+    --blue: #3182ce;
+    --blue-light: #ebf8ff;
+    --green: #276749;
+    --green-bg: #f0fff4;
+    --green-border: #9ae6b4;
+    --red: #9b2335;
+    --red-bg: #fff5f5;
+    --red-border: #feb2b2;
+    --yellow: #744210;
+    --yellow-bg: #fffff0;
+    --yellow-border: #faf089;
+    --gray-bg: #f7fafc;
+    --accent: #2b6cb0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6; }
+
+  /* ── Layout ── */
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 768px) { .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px) { .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr; } }
+
+  /* ── Header ── */
+  .report-header { background: linear-gradient(135deg, #1a365d 0%, #2a4a7f 100%);
+    color: white; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px; }
+  .report-header .company { font-size: 13px; color: #90cdf4; letter-spacing: 1px; text-transform: uppercase; }
+  .report-header h1 { font-size: 28px; font-weight: 700; margin: 6px 0 4px; }
+  .report-header .meta { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 16px; }
+  .report-header .price-box { background: rgba(255,255,255,0.12); border-radius: 8px; padding: 12px 20px; }
+  .report-header .price-label { font-size: 11px; color: #bee3f8; text-transform: uppercase; letter-spacing: 0.5px; }
+  .report-header .price-value { font-size: 26px; font-weight: 700; }
+  .report-header .price-sub { font-size: 12px; color: #bee3f8; margin-top: 2px; }
+  .report-header .info-box { background: rgba(255,255,255,0.08); border-radius: 8px; padding: 12px 20px; }
+  .report-header .info-label { font-size: 11px; color: #90cdf4; text-transform: uppercase; }
+  .report-header .info-value { font-size: 15px; font-weight: 600; }
+
+  /* ── Cards ── */
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+  .card h2 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 14px;
+    padding-bottom: 10px; border-bottom: 2px solid var(--blue); display: flex; align-items: center; gap: 8px; }
+  .card h2 .icon { font-size: 16px; }
+  .section-title { font-size: 17px; font-weight: 700; color: var(--accent); margin: 28px 0 14px;
+    padding-left: 10px; border-left: 4px solid var(--blue); }
+
+  /* ── KPI Cards ── */
+  .kpi-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 18px; text-align: center; }
+  .kpi-card .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .kpi-card .kpi-value { font-size: 22px; font-weight: 700; margin: 6px 0 4px; }
+  .kpi-card .kpi-sub { font-size: 11px; color: var(--muted); }
+  .kpi-green { border-top: 3px solid #38a169; }
+  .kpi-green .kpi-value { color: #276749; }
+  .kpi-red { border-top: 3px solid #e53e3e; }
+  .kpi-red .kpi-value { color: var(--red); }
+  .kpi-blue { border-top: 3px solid var(--blue); }
+  .kpi-blue .kpi-value { color: var(--accent); }
+  .kpi-yellow { border-top: 3px solid #d69e2e; }
+  .kpi-yellow .kpi-value { color: var(--yellow); }
+
+  /* ── Badge ── */
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+  .badge-green { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
+  .badge-red { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+  .badge-yellow { background: var(--yellow-bg); color: var(--yellow); border: 1px solid var(--yellow-border); }
+  .badge-blue { background: var(--blue-light); color: var(--accent); border: 1px solid #bee3f8; }
+  .badge-gray { background: #edf2f7; color: #4a5568; border: 1px solid #e2e8f0; }
+
+  /* ── Tables ── */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #2d3748; color: white; padding: 9px 12px; text-align: center;
+    font-weight: 600; white-space: nowrap; font-size: 12px; }
+  th:first-child { text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); text-align: center;
+    white-space: nowrap; }
+  td:first-child { text-align: left; font-weight: 500; }
+  tr:nth-child(even) td { background: #f7fafc; }
+  tr:last-child td { background: #fff8e7; font-weight: 600; }
+  .num-pos { color: #276749; font-weight: 600; }
+  .num-neg { color: var(--red); font-weight: 600; }
+  .num-neutral { color: var(--muted); }
+  .guidance-row td { background: #ebf8ff !important; color: #2c5282; }
+
+  /* ── Valuation Bar ── */
+  .val-bar-wrap { margin: 20px 0; }
+  .val-bar-label { display: flex; justify-content: space-between; font-size: 11px;
+    color: var(--muted); margin-bottom: 4px; }
+  .val-bar { height: 24px; background: linear-gradient(to right, #fc8181, #f6e05e, #68d391, #63b3ed, #9f7aea);
+    border-radius: 12px; position: relative; }
+  .val-bar-marker { position: absolute; top: -4px; transform: translateX(-50%);
+    width: 4px; height: 32px; background: #1a202c; border-radius: 2px; }
+  .val-bar-price { position: absolute; top: -24px; transform: translateX(-50%);
+    font-size: 12px; font-weight: 700; color: #1a202c; white-space: nowrap; }
+  .val-table tr:last-child td { background: transparent !important; font-weight: normal; }
+
+  /* ── News Cards ── */
+  .news-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .news-item:last-child { border-bottom: none; }
+  .news-dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+  .news-dot-green { background: #38a169; }
+  .news-dot-red { background: #e53e3e; }
+  .news-dot-yellow { background: #d69e2e; }
+  .news-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .news-body { font-size: 12px; color: var(--muted); }
+
+  /* ── Business bars ── */
+  .biz-item { margin-bottom: 12px; }
+  .biz-label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 4px; }
+  .biz-bar { height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; }
+  .biz-bar-fill { height: 100%; border-radius: 5px; }
+
+  /* ── Tooltip ── */
+  .tip { border-bottom: 1px dashed var(--blue); cursor: help; color: var(--accent); }
+
+  /* ── Bull Bear ── */
+  .bb-list { list-style: none; }
+  .bb-list li { padding: 6px 0; font-size: 13px; padding-left: 20px; position: relative; }
+  .bb-list li::before { position: absolute; left: 0; }
+  .bull li::before { content: "▲"; color: #38a169; }
+  .bear li::before { content: "▼"; color: #e53e3e; }
+
+  /* ── Glossary ── */
+  .glossary { background: #f0f4ff; border: 1px solid #bee3f8; border-radius: 10px; padding: 20px; margin-top: 28px; }
+  .glossary h3 { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+  .glossary-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (max-width: 600px) { .glossary-grid { grid-template-columns: 1fr; } }
+  .glossary-item dt { font-size: 12px; font-weight: 700; color: var(--accent); }
+  .glossary-item dd { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* ── Disclaimer ── */
+  .disclaimer { background: #fffbeb; border: 1px solid #fbd38d; border-radius: 8px;
+    padding: 12px 16px; font-size: 11px; color: #744210; margin-top: 24px; }
+
+  /* ── Divider ── */
+  hr { border: none; border-top: 1px solid var(--border); margin: 8px 0; }
+
+  .text-sm { font-size: 12px; }
+  .text-muted { color: var(--muted); }
+  .mb-8 { margin-bottom: 8px; }
+  .mb-4 { margin-bottom: 4px; }
+  p { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <div class="report-header">
+    <div class="company">NASDAQ: MU &nbsp;|&nbsp; 半導體 — 記憶體</div>
+    <h1>Micron Technology（美光科技）</h1>
+    <div class="meta">
+      <div class="price-box">
+        <div class="price-label">昨日收盤價（2026-06-09）</div>
+        <div class="price-value">$935.89</div>
+        <div class="price-sub">6月9日盤中高 $989.15 / 低 $854.35（波動劇烈）</div>
+      </div>
+      <div class="info-box">
+        <div class="info-label">市值</div>
+        <div class="info-value">約 $1.07 兆美元</div>
+      </div>
+      <div class="info-box">
+        <div class="info-label">報告日期</div>
+        <div class="info-value">2026-06-10</div>
+      </div>
+      <div class="info-box">
+        <div class="info-label">下次財報</div>
+        <div class="info-value">2026-06-24 ⚡</div>
+      </div>
+      <div class="info-box">
+        <div class="info-label">年初至今漲幅</div>
+        <div class="info-value" style="color:#90cdf4">+174% YTD</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ KPI CARDS ══════════════ -->
+  <div class="grid-4" style="margin-bottom:24px">
+    <div class="kpi-card kpi-blue">
+      <div class="kpi-label">最新季營收（FQ2-26）</div>
+      <div class="kpi-value">$23.86B</div>
+      <div class="kpi-sub">年增 +196%</div>
+    </div>
+    <div class="kpi-card kpi-green">
+      <div class="kpi-label">最新季EPS（Non-GAAP）</div>
+      <div class="kpi-value">$12.20</div>
+      <div class="kpi-sub">年增 +682%</div>
+    </div>
+    <div class="kpi-card kpi-yellow">
+      <div class="kpi-label">前瞻本益比（FY2026E）</div>
+      <div class="kpi-value">~15.6x</div>
+      <div class="kpi-sub">以 $60 EPS 估算</div>
+    </div>
+    <div class="kpi-card kpi-red">
+      <div class="kpi-label">P/S 市銷率（TTM）</div>
+      <div class="kpi-value">18.4x</div>
+      <div class="kpi-sub">歷史均值約 2–5x</div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 公司介紹 ══════════════ -->
+  <div class="section-title">公司介紹</div>
+  <div class="grid-2">
+    <div class="card">
+      <h2><span class="icon">🏢</span> 美光是做什麼的？</h2>
+      <p>美光科技（Micron）成立於 1978 年，是美國最大、全球前三的<strong>記憶體晶片製造商</strong>，與三星（韓國）、SK 海力士（韓國）並列三大巨頭。</p>
+      <p>你每天用到的手機、電腦、伺服器，裡面的「記憶體（RAM）」和「儲存空間（NAND Flash）」，很可能就是美光製造的。</p>
+      <p><strong>2026 年最大成長動力：HBM（高頻寬記憶體）</strong><br>
+      為 AI 加速晶片（如輝達 H100/H200/GB200）量身設計，速度比普通 DRAM 快 3–10 倍。AI 訓練模型需要大量 HBM，需求爆炸性成長。</p>
+      <hr style="margin:12px 0">
+      <div class="text-sm text-muted">
+        <strong>注意：</strong>美光的<span class="tip" title="美光財政年度從9月開始，到隔年8月結束。例如FY2026 = 2025年9月 ~ 2026年8月">財政年度</span>
+        從 9 月開始（FY2026 = 2025年9月 ~ 2026年8月），與一般認知的日曆年度不同。
+      </div>
+    </div>
+    <div class="card">
+      <h2><span class="icon">📊</span> 主要業務組成（FQ2-26 估算）</h2>
+      <div class="biz-item">
+        <div class="biz-label">
+          <span><strong>DRAM 動態隨機存取記憶體</strong>（含 HBM）</span>
+          <span style="color:var(--accent)"><strong>~73%</strong></span>
+        </div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:73%;background:#3182ce"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">一般電腦/伺服器 RAM + AI 專用 HBM，最高毛利率來源</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label">
+          <span><strong>NAND Flash 快閃記憶體</strong></span>
+          <span style="color:#d69e2e"><strong>~22%</strong></span>
+        </div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:22%;background:#d69e2e"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">固態硬碟（SSD）、手機儲存空間，毛利率較低</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label">
+          <span><strong>其他（嵌入式/Other）</strong></span>
+          <span style="color:#718096"><strong>~5%</strong></span>
+        </div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:5%;background:#a0aec0"></div></div>
+      </div>
+      <hr style="margin:14px 0">
+      <div class="text-sm text-muted">
+        <strong>主要客戶：</strong>輝達（AI 伺服器 HBM）、亞馬遜 AWS、微軟 Azure、各大手機品牌<br>
+        <strong>競爭對手：</strong>三星（Samsung）、SK 海力士（Hynix）
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 季度財報追蹤 ══════════════ -->
+  <div class="section-title">季度財報追蹤（近 6 季）</div>
+  <div class="card">
+    <h2><span class="icon">📋</span> 季度獲利與營收 — 完整追蹤表</h2>
+    <p class="text-sm text-muted mb-8">
+      <span class="tip" title="EPS = 每股盈餘，公司這一季賺了多少錢，再除以股票總數。數字越高越好。">EPS</span> 使用 GAAP（官方會計）標準。
+      YoY = 與去年同季比；QoQ = 與上一季比。
+      <span class="badge badge-blue" style="margin-left:4px">指引</span> = 公司自己預測下一季的業績
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>季度</th>
+            <th>對應財季</th>
+            <th>EPS<br>GAAP</th>
+            <th>EPS<br>YoY</th>
+            <th>EPS<br>QoQ</th>
+            <th>營收<br>（B）</th>
+            <th>營收<br>YoY</th>
+            <th>營收<br>QoQ</th>
+            <th>分析師共識<br>（預期）</th>
+            <th>Beat / Miss</th>
+            <th>達成情況</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025 Q1</td>
+            <td><span class="badge badge-gray">FQ2-25</span></td>
+            <td>$1.41</td>
+            <td class="num-pos">+99%</td>
+            <td class="num-neg">-16%</td>
+            <td>$8.05</td>
+            <td class="num-pos">+38%</td>
+            <td class="num-neg">-8%</td>
+            <td>EPS $1.56 / Rev $8.71B</td>
+            <td>EPS <span class="num-neg">-9.6%</span> / Rev <span class="num-neg">-7.6%</span></td>
+            <td><span class="badge badge-red">未達預期</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q2</td>
+            <td><span class="badge badge-gray">FQ3-25</span></td>
+            <td>$1.68</td>
+            <td class="num-pos">+460%</td>
+            <td class="num-pos">+19%</td>
+            <td>$9.30</td>
+            <td class="num-pos">+37%</td>
+            <td class="num-pos">+16%</td>
+            <td>EPS $1.61 / Rev ~$8.9B</td>
+            <td>EPS <span class="num-pos">+18.6%</span> / Rev <span class="num-pos">+4.5%</span></td>
+            <td><span class="badge badge-green">大幅 Beat</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q3</td>
+            <td><span class="badge badge-gray">FQ4-25</span></td>
+            <td>$2.83</td>
+            <td class="num-pos">+258%</td>
+            <td class="num-pos">+68%</td>
+            <td>$11.32</td>
+            <td class="num-pos">+46%</td>
+            <td class="num-pos">+22%</td>
+            <td>EPS $2.79 / Rev ~$10.7B</td>
+            <td>EPS <span class="num-pos">+8.6%</span> / Rev <span class="num-pos">+5.8%</span></td>
+            <td><span class="badge badge-green">Beat</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q4</td>
+            <td><span class="badge badge-gray">FQ1-26</span></td>
+            <td>$4.60</td>
+            <td class="num-pos">+176%</td>
+            <td class="num-pos">+63%</td>
+            <td>$13.64</td>
+            <td class="num-pos">+57%</td>
+            <td class="num-pos">+21%</td>
+            <td>EPS $3.82 / Rev $11.32B</td>
+            <td>EPS <span class="num-pos">+25.1%</span> / Rev <span class="num-pos">+20.5%</span></td>
+            <td><span class="badge badge-green">大幅 Beat</span></td>
+          </tr>
+          <tr>
+            <td>2026 Q1</td>
+            <td><span class="badge badge-blue">FQ2-26</span></td>
+            <td>$12.07</td>
+            <td class="num-pos">+756%</td>
+            <td class="num-pos">+162%</td>
+            <td>$23.86</td>
+            <td class="num-pos">+196%</td>
+            <td class="num-pos">+75%</td>
+            <td>EPS $9.00 / Rev $19.74B</td>
+            <td>EPS <span class="num-pos">+34.1%</span> / Rev <span class="num-pos">+20.8%</span></td>
+            <td><span class="badge badge-green">大幅 Beat</span></td>
+          </tr>
+          <tr class="guidance-row">
+            <td>2026 Q2 🔜</td>
+            <td><span class="badge badge-blue">FQ3-26</span></td>
+            <td><em>$18.90<br><span class="text-sm">（指引中值）</span></em></td>
+            <td class="num-pos">+1,025%</td>
+            <td class="num-pos">+57%</td>
+            <td><em>$33.5B<br><span class="text-sm">（指引中值）</span></em></td>
+            <td class="num-pos">+260%</td>
+            <td class="num-pos">+40%</td>
+            <td>待公布</td>
+            <td>待公布</td>
+            <td><span class="badge badge-yellow">⏳ 6/24 待報</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;font-size:11px;color:var(--muted)">
+      ▸ 連續 4 季大幅超越分析師預期，EPS 從 $1.41 → $12.07，成長 8.6 倍（8 個月）<br>
+      ▸ 2026Q2 為指引數字，Non-GAAP EPS 指引為 $19.15，實際財報日：2026-06-24
+    </div>
+  </div>
+
+  <!-- ══════════════ 關鍵財務指標 ══════════════ -->
+  <div class="section-title">關鍵財務指標（基於昨日收盤 $935.89）</div>
+  <div class="grid-3">
+    <div class="card">
+      <h2><span class="icon">💰</span> 獲利能力</h2>
+      <table class="val-table" style="font-size:12px">
+        <tr><td>TTM 營收</td><td style="text-align:right;font-weight:600">$58.1B</td></tr>
+        <tr><td>TTM Non-GAAP EPS</td><td style="text-align:right;font-weight:600">$21.92</td></tr>
+        <tr><td>TTM GAAP EPS</td><td style="text-align:right">$21.18</td></tr>
+        <tr><td>Non-GAAP 毛利率（最新季）</td><td style="text-align:right;color:var(--green)"><strong>~53%</strong></td></tr>
+        <tr><td>FY2026E EPS（分析師估）</td><td style="text-align:right;font-weight:600">$55–65</td></tr>
+        <tr><td>FY2026E 營收（分析師估）</td><td style="text-align:right;font-weight:600">~$111B</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2><span class="icon">📏</span> 估值倍數</h2>
+      <table class="val-table" style="font-size:12px">
+        <tr><td>前瞻 P/E（FY2026E $60）</td><td style="text-align:right"><strong>15.6x</strong></td></tr>
+        <tr><td>TTM P/E（GAAP）</td><td style="text-align:right">44.2x</td></tr>
+        <tr><td>P/S（TTM）</td><td style="text-align:right;color:var(--red)"><strong>18.4x</strong> ⚠️</td></tr>
+        <tr><td>P/S（Forward FY2026E）</td><td style="text-align:right">9.6x</td></tr>
+        <tr><td>EV/EBITDA（TTM）</td><td style="text-align:right;color:var(--red)">41.0x ⚠️</td></tr>
+        <tr><td>FCF Yield（TTM）</td><td style="text-align:right">1.2%</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2><span class="icon">🏦</span> 資產負債（FQ2-26）</h2>
+      <table class="val-table" style="font-size:12px">
+        <tr><td>市值</td><td style="text-align:right;font-weight:600">$1,069B</td></tr>
+        <tr><td>總負債</td><td style="text-align:right">$10.8B</td></tr>
+        <tr><td>現金及等價物</td><td style="text-align:right;color:var(--green)"><strong>$14.6B</strong></td></tr>
+        <tr><td>淨現金（正 = 零負債）</td><td style="text-align:right;color:var(--green)"><strong>+$3.8B</strong></td></tr>
+        <tr><td>TTM 自由現金流（FCF）</td><td style="text-align:right">$12.8B</td></tr>
+        <tr><td>股東權益（估）</td><td style="text-align:right">~$57B</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- ══════════════ 估值分析 ══════════════ -->
+  <div class="section-title">估值分析 — 合理價在哪？</div>
+  <div class="card">
+    <h2><span class="icon">🎯</span> 多模型估值彙整（現價 $935.89）</h2>
+    <p class="text-sm text-muted mb-8">
+      估值模型各有假設，沒有「絕對正確」的合理價。以下呈現多種方法的結果，以及各自適用情境。
+    </p>
+
+    <!-- Visual Bar -->
+    <div class="val-bar-wrap">
+      <div class="val-bar-label">
+        <span>保守 $250</span>
+        <span>$400</span>
+        <span>$700</span>
+        <span>$950</span>
+        <span>$1,200</span>
+        <span>樂觀 $1,425</span>
+      </div>
+      <div class="val-bar" style="position:relative;height:30px;border-radius:12px;
+        background:linear-gradient(to right,#fc8181 0%,#f6e05e 30%,#68d391 55%,#63b3ed 75%,#9f7aea 100%)">
+        <!-- 現價標記 -->
+        <div style="position:absolute;left:59%;top:0;width:3px;height:100%;background:#1a202c;border-radius:2px"></div>
+        <div style="position:absolute;left:59%;transform:translateX(-50%);top:-22px;
+          font-size:12px;font-weight:700;color:#1a202c;white-space:nowrap">★ 現價 $936</div>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:6px;font-size:10px;color:var(--muted)">
+        <span style="color:var(--red)">● 高估風險高</span>
+        <span style="color:#744210">● 些微高估</span>
+        <span style="color:var(--green)">● 合理區間</span>
+        <span style="color:var(--blue)">● 成長溢價</span>
+        <span style="color:#553c9a">● 超樂觀情境</span>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:20px">
+      <table>
+        <thead>
+          <tr>
+            <th>估值模型</th>
+            <th>估算合理價</th>
+            <th>與現價差距</th>
+            <th>訊號</th>
+            <th>適用情境</th>
+            <th>新手說明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Forward P/E</strong></td>
+            <td>$900</td>
+            <td class="num-neg">-3.8%</td>
+            <td><span class="badge badge-yellow">HOLD</span></td>
+            <td>有獲利的成長股<br><span class="text-sm text-muted">⭐ 主要模型</span></td>
+            <td class="text-sm text-muted">預期明年賺多少 × 合理倍數（15x）</td>
+          </tr>
+          <tr>
+            <td><strong>PEG Ratio</strong></td>
+            <td>$1,800</td>
+            <td class="num-pos">+92%</td>
+            <td><span class="badge badge-green">BUY</span></td>
+            <td>高成長股<br><span class="text-sm text-muted">⭐ 主要模型</span></td>
+            <td class="text-sm text-muted">把成長速度也考慮進去的本益比，成長越快溢價越合理</td>
+          </tr>
+          <tr>
+            <td><strong>DCF 折現現金流</strong></td>
+            <td>$1,141</td>
+            <td class="num-pos">+22%</td>
+            <td><span class="badge badge-green">BUY</span></td>
+            <td>FCF 為正的成熟股<br><span class="text-sm text-muted">輔助模型</span></td>
+            <td class="text-sm text-muted">把未來幾年的現金流折算成今天的價值，強依賴假設</td>
+          </tr>
+          <tr>
+            <td><strong>EV/EBITDA</strong></td>
+            <td>$413</td>
+            <td class="num-neg">-56%</td>
+            <td><span class="badge badge-red">SELL</span></td>
+            <td>成熟獲利股<br><span class="text-sm text-muted">輔助模型</span></td>
+            <td class="text-sm text-muted">當前本業獲利（EBITDA）的合理倍數，但無法反映未來高成長</td>
+          </tr>
+          <tr>
+            <td><strong>P/S 市銷率</strong></td>
+            <td>$254</td>
+            <td class="num-neg">-73%</td>
+            <td><span class="badge badge-red">SELL</span></td>
+            <td>成長股 / 虧損股<br><span class="text-sm text-muted">輔助參考</span></td>
+            <td class="text-sm text-muted">以營收為基礎，歷史均值 2–5x；現值 18x 遠超歷史</td>
+          </tr>
+          <tr>
+            <td><strong>EV/Revenue</strong></td>
+            <td>$258</td>
+            <td class="num-neg">-72%</td>
+            <td><span class="badge badge-red">SELL</span></td>
+            <td>成長股<br><span class="text-sm text-muted">輔助參考</span></td>
+            <td class="text-sm text-muted">比 P/S 更精確（考慮負債），同樣顯示估值偏高</td>
+          </tr>
+          <tr>
+            <td><strong>Rule of 40</strong></td>
+            <td>$1,425</td>
+            <td class="num-pos">+52%</td>
+            <td><span class="badge badge-green">BUY</span></td>
+            <td>高成長科技<br><span class="text-sm text-muted">SaaS / 高成長適用</span></td>
+            <td class="text-sm text-muted">營收成長 90% + FCF利潤率 22% = 112分（頂尖），隱含高溢價合理</td>
+          </tr>
+          <tr>
+            <td><strong>FCF Yield</strong></td>
+            <td>$280</td>
+            <td class="num-neg">-70%</td>
+            <td><span class="badge badge-red">SELL</span></td>
+            <td>成熟穩健股<br><span class="text-sm text-muted">輔助參考</span></td>
+            <td class="text-sm text-muted">現金流殖利率僅 1.2%，低於合理 4% 目標</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:#f0fff4;border:1px solid var(--green-border);border-radius:8px;padding:14px;margin-top:16px">
+      <strong style="color:var(--green)">📌 如何解讀這麼大的分歧？</strong>
+      <p class="text-sm" style="margin-top:6px">
+        傳統估值模型（P/S、EV/EBITDA、FCF Yield）都顯示「高估」，因為它們是用<strong>現在的數字</strong>來衡量，無法反映未來成長。
+        但美光正處於 <strong>HBM 超級週期</strong>：未來 2 年營收可能翻 3 倍，如果 FY2027 EPS 達 $40–60，現在的本益比就不貴了。
+        <br><br>
+        核心問題不是「現在值多少」，而是「<strong>HBM 週期能維持多久？</strong>」。
+      </p>
+    </div>
+
+    <div style="margin-top:12px;font-size:12px;color:var(--muted)">
+      Reverse DCF 診斷：當前股價隱含 Stage 1 FCF 年成長率約 <strong>+24.8%</strong>（假設 WACC 10%）。<br>
+      → 市場預期未來 5 年 FCF 年成長約 25%。若實際能達到，現價合理；若週期反轉，則面臨大幅修正風險。
+    </div>
+  </div>
+
+  <!-- ══ 估值推算過程 ══ -->
+  <div class="section-title" style="margin-top:28px">估值推算過程（逐步計算）</div>
+  <p style="font-size:12px;color:var(--muted);margin-bottom:16px">
+    以下依「主要模型 → 輔助模型 → 診斷工具」順序說明各模型的計算步驟。輸入資料以昨日收盤日（2026-06-09）的公開財報為基準。
+  </p>
+
+  <style>
+    .calc-card { background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px; overflow:hidden; }
+    .calc-header { padding:12px 18px; display:flex; align-items:center; gap:10px; border-bottom:1px solid var(--border); }
+    .calc-header .model-name { font-size:15px; font-weight:700; }
+    .calc-header .model-rank { font-size:11px; padding:2px 8px; border-radius:10px; font-weight:600; }
+    .rank-primary { background:#ebf8ff; color:#2c5282; }
+    .rank-aux { background:#f0fff4; color:#276749; }
+    .rank-diag { background:#faf5ff; color:#553c9a; }
+    .calc-body { padding:16px 18px; }
+    .formula-box { background:#f7fafc; border-left:4px solid var(--blue); padding:10px 14px;
+      font-size:12px; border-radius:0 6px 6px 0; margin-bottom:14px; font-family:monospace; line-height:1.8; }
+    .formula-box strong { color:var(--accent); }
+    .calc-steps { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+    @media(max-width:600px){ .calc-steps { grid-template-columns:1fr; } }
+    .calc-input { background:#f7fafc; border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
+    .calc-input .ci-title { font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase;
+      margin-bottom:8px; letter-spacing:0.5px; }
+    .calc-input table { width:100%; font-size:12px; }
+    .calc-input td { padding:3px 0; border:none; background:transparent; }
+    .calc-input td:first-child { color:var(--text); }
+    .calc-input td:last-child { text-align:right; font-weight:600; font-family:monospace; color:var(--accent); }
+    .calc-result { background:linear-gradient(135deg,#ebf8ff,#e6fffa); border:1px solid #bee3f8;
+      border-radius:8px; padding:14px; text-align:center; }
+    .calc-result .res-label { font-size:11px; color:var(--muted); text-transform:uppercase; }
+    .calc-result .res-value { font-size:24px; font-weight:800; color:var(--accent); margin:4px 0; }
+    .calc-result .res-signal { font-size:12px; }
+    .calc-note { background:#fffbeb; border:1px solid #fbd38d; border-radius:6px;
+      padding:10px 12px; font-size:12px; color:#744210; margin-top:8px; }
+    .calc-warn { background:var(--red-bg); border:1px solid var(--red-border); border-radius:6px;
+      padding:10px 12px; font-size:12px; color:var(--red); margin-top:8px; }
+    .step-arrow { font-size:13px; color:var(--muted); margin:0 4px; }
+    .highlight-row td { background:#fffde7 !important; font-weight:700; }
+    .dcf-table { width:100%; font-size:11px; border-collapse:collapse; margin-top:6px; }
+    .dcf-table th { background:#2d3748; color:white; padding:5px 8px; font-size:11px; }
+    .dcf-table td { padding:4px 8px; border-bottom:1px solid var(--border); text-align:right; font-family:monospace; }
+    .dcf-table td:first-child { text-align:center; }
+    .dcf-table tr.stage2 td { background:#f0fff4; }
+    .dcf-table tr.tv-row td { background:#ebf8ff; font-weight:700; }
+    .dcf-table tr.total-row td { background:#2d3748; color:white; font-weight:700; }
+  </style>
+
+  <!-- ─── Primary 1: Forward P/E ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-primary">★ 主要模型 1</span>
+      <span class="model-name">Forward P/E — 前瞻本益比</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：有正 EPS 的成長股</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理股價 = 預估 EPS（下一財年）× 目標本益比（P/E）<br>
+        <strong>邏輯：</strong>「我願意為這家公司每賺 1 塊錢，付出多少錢」→ 乘上預期每股獲利，得出合理股價
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">輸入數值</div>
+          <table>
+            <tr><td>FY2026E EPS（分析師共識，Non-GAAP）</td><td>$60.00</td></tr>
+            <tr><td>目標 P/E（半導體產業歷史均值）</td><td>15x</td></tr>
+            <tr><td>現值 P/E（$935.89 ÷ $60）</td><td>15.6x</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div style="font-size:13px;font-family:monospace;color:var(--muted);margin-bottom:6px">$60.00 × 15x =</div>
+          <div class="res-value">$900</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD</span> 現價 $936，超出合理價約 +4%</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>敏感度：</strong>目標 P/E 每上調 1x，合理價增加 $60。若市場給予 16x → $960；若給 20x → $1,200。<br>
+        P/E 15x 是「成熟半導體均值」，HBM 超級週期中市場通常給更高溢價，但週期反轉時會快速收縮。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Primary 2: PEG ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-primary">★ 主要模型 2</span>
+      <span class="model-name">PEG Ratio — 成長調整本益比</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：高成長股，Peter Lynch 發明</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>PEG = 現值 P/E ÷ EPS 成長率(%)<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;合理 P/E = 目標 PEG × EPS 成長率(%)&nbsp;&nbsp;&nbsp;&nbsp;合理股價 = 合理 P/E × 預估 EPS<br>
+        <strong>邏輯：</strong>成長越快，理應享有更高本益比。PEG = 1 是 Lynch 定義的「公允價格」，&lt; 1 低估，&gt; 2 貴
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">輸入數值</div>
+          <table>
+            <tr><td>EPS 5 年預估 CAGR</td><td>30%</td></tr>
+            <tr><td>目標 PEG（公允標準）</td><td>1.0x</td></tr>
+            <tr><td>FY2026E EPS</td><td>$60.00</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>合理 P/E = 1.0 × 30</td><td>30x</td></tr>
+            <tr><td>現值 PEG = 15.6x ÷ 30</td><td style="color:var(--green)"><strong>0.52x</strong></td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div style="font-size:13px;font-family:monospace;color:var(--muted);margin-bottom:6px">$60 × 30x =</div>
+          <div class="res-value">$1,800</div>
+          <div class="res-signal"><span class="badge badge-green">BUY</span> 現值 PEG 0.52，遠低於 1.0</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>PEG 0.52 按 Lynch 標準屬於低估，說明市場「沒有完全定價美光的成長速度」。<br>
+        但要注意：30% CAGR 是 HBM 週期的樂觀假設，若週期在 3 年內見頂，實際 CAGR 可能只有 10–15%，
+        PEG 合理價將降至 $900–$1,350。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Aux 1: DCF ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 1</span>
+      <span class="model-name">DCF — 兩階段折現現金流</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：FCF 為正的成熟股（最複雜，最依賴假設）</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理股價 = (未來 10 年 FCF 現值總和 + 終值現值 + 淨現金) ÷ 股數<br>
+        <strong>邏輯：</strong>把公司「未來每年賺的錢」，用折現率換算成今天的價值加總。就像問：「銀行存多少錢，
+        10 年後才能產生這麼多現金流？」<br>
+        <strong>前提：</strong>TTM FCF = $12,808M（已為正值，DCF 可用）
+      </div>
+      <div class="calc-input" style="margin-bottom:12px">
+        <div class="ci-title">輸入假設（Bull Case）</div>
+        <table>
+          <tr><td>基準 FCF（TTM）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">$12,808M</td></tr>
+          <tr><td>Stage 1 FCF 成長率（第 1–5 年）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">+30% / 年</td></tr>
+          <tr><td>Stage 2 FCF 成長率（第 6–10 年）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">+25% / 年</td></tr>
+          <tr><td>終值永續成長率（Terminal Growth）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">4%</td></tr>
+          <tr><td>折現率 WACC（資金成本）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">10%</td></tr>
+          <tr><td>淨現金（現金 $14.6B − 負債 $10.8B）</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--green)">+$3,791M</td></tr>
+          <tr><td>總股數</td><td style="text-align:right;font-weight:600;font-family:monospace;color:var(--accent)">1,142M 股</td></tr>
+        </table>
+      </div>
+
+      <!-- DCF Detail Table -->
+      <div style="overflow-x:auto;margin-bottom:12px">
+        <table class="dcf-table">
+          <thead>
+            <tr><th>年度</th><th>FCF（預測）</th><th>折現因子 1/(1.10)^t</th><th>FCF 現值（PV）</th><th>階段</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>$16,650M</td><td>0.9091</td><td>$15,137M</td><td>Stage 1 +30%</td></tr>
+            <tr><td>2</td><td>$21,645M</td><td>0.8264</td><td>$17,890M</td><td>Stage 1 +30%</td></tr>
+            <tr><td>3</td><td>$28,139M</td><td>0.7513</td><td>$21,141M</td><td>Stage 1 +30%</td></tr>
+            <tr><td>4</td><td>$36,581M</td><td>0.6830</td><td>$24,987M</td><td>Stage 1 +30%</td></tr>
+            <tr><td>5</td><td>$47,555M</td><td>0.6209</td><td>$29,527M</td><td>Stage 1 +30%</td></tr>
+            <tr class="stage2"><td>6</td><td>$59,444M</td><td>0.5645</td><td>$33,554M</td><td>Stage 2 +25%</td></tr>
+            <tr class="stage2"><td>7</td><td>$74,305M</td><td>0.5131</td><td>$38,131M</td><td>Stage 2 +25%</td></tr>
+            <tr class="stage2"><td>8</td><td>$92,882M</td><td>0.4665</td><td>$43,329M</td><td>Stage 2 +25%</td></tr>
+            <tr class="stage2"><td>9</td><td>$116,102M</td><td>0.4241</td><td>$49,238M</td><td>Stage 2 +25%</td></tr>
+            <tr class="stage2"><td>10</td><td>$145,127M</td><td>0.3855</td><td>$55,952M</td><td>Stage 2 +25%</td></tr>
+            <tr class="tv-row"><td colspan="2">終值 TV = $145,127M × 1.04 ÷ 0.06</td><td>0.3855</td><td>$969,840M</td><td>Terminal Value</td></tr>
+            <tr class="total-row"><td colspan="3" style="text-align:right">FCF 現值總和</td><td>$1,298,726M</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">現值組成比例</div>
+          <table>
+            <tr><td>Stage 1 合計（第1-5年）</td><td>$108,682M <span style="color:var(--muted)">8.4%</span></td></tr>
+            <tr><td>Stage 2 合計（第6-10年）</td><td>$220,204M <span style="color:var(--muted)">17.0%</span></td></tr>
+            <tr><td>終值 PV</td><td style="color:#e53e3e"><strong>$969,840M <span style="color:var(--muted)">74.6%</span></strong></td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>加：淨現金</td><td>+$3,791M</td></tr>
+            <tr><td>股權價值合計</td><td><strong>$1,302,517M</strong></td></tr>
+            <tr><td>÷ 1,142M 股</td><td>＝</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value">$1,141</div>
+          <div class="res-signal"><span class="badge badge-green">BUY</span> 現價低於合理價 +22%</div>
+        </div>
+      </div>
+      <div class="calc-warn">
+        ⚠️ <strong>DCF 最大風險：74.6% 的價值來自「終值」（第 10 年後的永續現金流）。</strong>
+        這代表 WACC 或終值成長率的微小變化，就會讓合理價劇烈波動。
+        例如：WACC 從 10% 調升至 12%，合理價即降至約 $680。
+        DCF 更像一個「如果假設成真，才值多少錢」的情境工具，而非確定性估值。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Aux 2: EV/EBITDA ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 2</span>
+      <span class="model-name">EV/EBITDA — 企業價值倍數</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：排除負債與折舊差異的比較</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理 EV = TTM EBITDA × 目標倍數 &nbsp;→&nbsp; 合理股價 = (合理 EV + 淨現金) ÷ 股數<br>
+        <strong>EBITDA：</strong>稅前息前折舊攤銷前獲利，可理解為「本業現金獲利能力」，排除財務結構差異
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>TTM EBITDA（估算）</td><td>$26,000M</td></tr>
+            <tr><td>× 目標倍數（半導體均值）</td><td>18x</td></tr>
+            <tr><td>= 合理 EV</td><td>$468,000M</td></tr>
+            <tr><td>+ 淨現金（非淨負債）</td><td>+$3,791M</td></tr>
+            <tr><td>= 合理股權價值</td><td>$471,791M</td></tr>
+            <tr><td>÷ 1,142M 股</td><td>＝</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>現值 EV/EBITDA</td><td style="color:var(--red)">41.0x ⚠️</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value" style="color:var(--red)">$413</div>
+          <div class="res-signal"><span class="badge badge-red">SELL</span> 現值 41x 遠超目標 18x</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>EV/EBITDA 41x 高出正常均值 2 倍以上，說明股價已大幅定價未來成長。
+        這個模型以「今天的 EBITDA」為基準，無法反映 HBM 爆發後 EBITDA 可能在 FY2027 翻倍的預期。
+        若用 FY2026E EBITDA（估 ~$65B），倍數降至 16.4x，合理價升至約 $1,000。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Aux 3: EV/Revenue ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 3</span>
+      <span class="model-name">EV/Revenue — 企業價值 / 營收</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：損益表尚未正常化的成長股</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理 EV = TTM Revenue × 目標倍數 &nbsp;→&nbsp; 合理股價 = (合理 EV + 淨現金) ÷ 股數<br>
+        <strong>優點：</strong>比 P/S 更準確（P/S 忽略負債），當 EBITDA 為負或失真時可用
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>TTM 營收</td><td>$58,119M</td></tr>
+            <tr><td>× 目標倍數（半導體均值）</td><td>5x</td></tr>
+            <tr><td>= 合理 EV</td><td>$290,595M</td></tr>
+            <tr><td>+ 淨現金</td><td>+$3,791M</td></tr>
+            <tr><td>= 合理股權價值</td><td>$294,386M</td></tr>
+            <tr><td>÷ 1,142M 股</td><td>＝</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>現值 EV/Revenue</td><td style="color:var(--red)">18.3x ⚠️</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value" style="color:var(--red)">$258</div>
+          <div class="res-signal"><span class="badge badge-red">SELL</span> 現值 18.3x 遠超目標 5x</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>EV/Revenue 18x 在半導體歷史上極罕見（過去均值 2–5x）。
+        若以 FY2026E 營收 ~$111B 計算，Forward EV/Revenue 降至約 9.6x，仍高但較可理解。
+        這類傳統倍數模型反映「現在已知的數字」，HBM 爆發期的合理倍數本就高於均值。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Aux 4: Rule of 40 ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 4</span>
+      <span class="model-name">Rule of 40 — 高成長健康度指標</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：SaaS / 高成長科技（隱含 P/S 估值）</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>R40 分數 = 營收成長率(%) + FCF 利潤率(%) &nbsp;→&nbsp; 隱含合理 P/S = R40 × 0.25<br>
+        <strong>邏輯：</strong>成長快 + 現金流強的公司，理應享有更高的 P/S 倍數。分數越高，市場溢價越合理
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>FY2026E 營收 YoY 成長率</td><td>+90%</td></tr>
+            <tr><td>FCF 利潤率 = $12,808 ÷ $58,119</td><td>22.0%</td></tr>
+            <tr><td>R40 分數 = 90 + 22</td><td style="color:var(--green)"><strong>112 分</strong></td></tr>
+            <tr><td>評級（≥60 = 頂尖）</td><td><span class="badge badge-green">頂尖</span></td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>隱含合理 P/S = 112 × 0.25</td><td><strong>28x</strong></td></tr>
+            <tr><td>合理市值 = $58,119M × 28</td><td>$1,627,332M</td></tr>
+            <tr><td>÷ 1,142M 股</td><td>＝</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value">$1,425</div>
+          <div class="res-signal"><span class="badge badge-green">BUY</span> 頂尖成長動能支撐高估值</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>R40 = 112 是非常高的分數（一般 SaaS 達 60 已屬頂尖），說明美光目前同時擁有
+        爆炸性成長（+90%）和強勁現金流（22% FCF Margin）。隱含合理 P/S 28x 遠高於傳統均值，
+        但支撐論點是週期高峰期的異常高成長。待成長率回落至 20% 以下，R40 分數將大幅下降。
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Diagnostic: Reverse DCF ─── -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-diag">診斷工具</span>
+      <span class="model-name">Reverse DCF — 反推市場隱含成長預期</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">診斷用：問「市場預期多少成長，才撐得起現在股價」</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>做法：</strong>把現有股價代入 DCF，反過來求解「Stage 1 需要多少 FCF 成長率，才能讓 DCF 合理股價 = 現價」<br>
+        <strong>用途：</strong>不是問「值多少」，而是問「市場在賭什麼？」——若隱含成長率 &gt; 合理預期，代表股價過於樂觀
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">計算過程（二分搜尋法）</div>
+          <table>
+            <tr><td>當前市值</td><td>$1,068,787M</td></tr>
+            <tr><td>淨現金（+）</td><td>+$3,791M</td></tr>
+            <tr><td>隱含 EV（目標）</td><td>$1,064,996M</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>固定假設：Stage 2 成長</td><td>+25%</td></tr>
+            <tr><td>固定假設：WACC</td><td>10%</td></tr>
+            <tr><td>固定假設：終值成長</td><td>4%</td></tr>
+            <tr><td>求解：使 DCF EV = $1,065B 的 Stage1</td><td style="color:var(--accent)"><strong>+24.8%</strong></td></tr>
+          </table>
+        </div>
+        <div class="calc-result" style="background:linear-gradient(135deg,#faf5ff,#e9d8fd)">
+          <div class="res-label">市場隱含 Stage 1 成長率</div>
+          <div class="res-value" style="color:#553c9a">+24.8%</div>
+          <div class="res-signal" style="font-size:12px">市場預期未來 5 年 FCF 年成長約 25%</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+        <div style="background:#f0fff4;border:1px solid var(--green-border);border-radius:6px;padding:10px;font-size:12px">
+          <strong style="color:var(--green)">✅ 樂觀情境：隱含成長合理</strong><br>
+          若 HBM 超級週期持續 5 年，FCF 年成長 25% 完全可達。美光 FY2026E FCF 可能超過 $20B，現價甚至保守。
+        </div>
+        <div style="background:var(--red-bg);border:1px solid var(--red-border);border-radius:6px;padding:10px;font-size:12px">
+          <strong style="color:var(--red)">⚠️ 悲觀情境：成長不及預期</strong><br>
+          若半導體週期在 2–3 年內反轉，FCF 成長率降至 5–10%，Reverse DCF 顯示股價將面臨 50% 以上的修正空間。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Summary Table ─── -->
+  <div class="card" style="margin-top:4px">
+    <h2><span class="icon">📊</span> 各模型合理價彙整 × 現價對比</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>模型</th><th>類型</th><th>合理股價</th><th>vs 現價 $935.89</th><th>核心假設</th><th>訊號</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Forward P/E</strong></td><td><span class="badge badge-blue">主要</span></td><td>$900</td><td class="num-neg">-3.8%</td><td>FY2026E EPS $60 × P/E 15x</td><td><span class="badge badge-yellow">HOLD</span></td></tr>
+          <tr><td><strong>PEG Ratio</strong></td><td><span class="badge badge-blue">主要</span></td><td>$1,800</td><td class="num-pos">+92%</td><td>EPS CAGR 30% × PEG 1.0x</td><td><span class="badge badge-green">BUY</span></td></tr>
+          <tr><td>DCF 兩階段</td><td><span class="badge badge-green">輔助</span></td><td>$1,141</td><td class="num-pos">+22%</td><td>FCF +30%→+25%，WACC 10%</td><td><span class="badge badge-green">BUY</span></td></tr>
+          <tr><td>EV/EBITDA</td><td><span class="badge badge-green">輔助</span></td><td>$413</td><td class="num-neg">-56%</td><td>TTM EBITDA $26B × 18x</td><td><span class="badge badge-red">SELL</span></td></tr>
+          <tr><td>EV/Revenue</td><td><span class="badge badge-green">輔助</span></td><td>$258</td><td class="num-neg">-72%</td><td>TTM Rev $58B × 5x</td><td><span class="badge badge-red">SELL</span></td></tr>
+          <tr><td>Rule of 40</td><td><span class="badge badge-green">輔助</span></td><td>$1,425</td><td class="num-pos">+52%</td><td>R40=112，隱含 P/S 28x</td><td><span class="badge badge-green">BUY</span></td></tr>
+          <tr style="background:#f7f0ff !important"><td>Reverse DCF</td><td><span class="badge" style="background:#faf5ff;color:#553c9a;border:1px solid #d6bcfa">診斷</span></td><td>—</td><td>—</td><td>市場隱含 FCF 成長 +24.8%</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;font-size:12px;color:var(--muted)">
+      <strong>解讀建議：</strong>
+      傳統倍數模型（EV/EBITDA、EV/Revenue）以「現在的財務數字」估值，適合穩定期；
+      成長模型（Forward P/E、PEG、Rule of 40）以「未來預期」定價，適合週期高峰期。
+      兩組模型的分歧，正是美光現在「高成長 vs 高風險」的本質矛盾。<br>
+      <strong>保守估值區間：</strong> $400–$900 &nbsp;|&nbsp; <strong>樂觀估值區間：</strong> $900–$1,800 &nbsp;|&nbsp; <strong>現價位置：</strong> 保守樂觀交界
+    </div>
+  </div>
+
+  <!-- ══════════════ 近期重要消息 ══════════════ -->
+  <div class="section-title">近期重要消息（2026 年 6 月）</div>
+  <div class="card">
+    <h2><span class="icon">📰</span> 消息面總覽</h2>
+    <div class="news-item">
+      <div class="news-dot news-dot-green" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">✅ 正面｜美光取得輝達 HBM 供應商認證</div>
+        <div class="news-body">
+          美光 HBM3E 記憶體正式通過輝達認證，供應輝達 GB200 NVL72 系統（最新 AI 伺服器平台）。
+          目前 HBM 產能已全數售出（sold out），2026 年供不應求。
+          <span class="badge badge-green" style="margin-left:4px">股價利多</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-green" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">✅ 正面｜HBM 全數售完、FQ3-26 指引大幅超預期</div>
+        <div class="news-body">
+          FQ3-26 指引：營收 $33.5B（±$0.75B），Non-GAAP EPS $19.15（±$0.40）。
+          大幅超越分析師預期（當時共識約 $19.74B 營收），顯示 HBM 需求持續加速。
+          <span class="badge badge-green" style="margin-left:4px">股價利多</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-yellow" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">⚠️ 中性偏負面｜Goldman Sachs：目標價 $900，維持「中立」評級</div>
+        <div class="news-body">
+          Goldman Sachs 分析師 James Schneider 將目標價從 $400 上調至 $900（大幅上調），
+          但評級仍維持「中立（Neutral）」。目標價 $900 低於現價 $936，消息公布後盤後股價滑落約 2%。
+          <span class="badge badge-yellow" style="margin-left:4px">高估疑慮</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-red" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">⚠️ 負面觀點｜Seeking Alpha：警告 $1 兆估值泡沫</div>
+        <div class="news-body">
+          部分分析師認為美光市值突破 $1 兆已脫離基本面，P/S 18x 遠超半導體歷史均值 2–5x，
+          認為股價已過度反映 HBM 樂觀預期，建議等回落至 $760 附近再考慮。
+          <span class="badge badge-red" style="margin-left:4px">估值風險</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" style="border:none;padding-bottom:0">
+      <div class="news-dot" style="background:#3182ce;margin-top:4px"></div>
+      <div>
+        <div class="news-title">📅 關鍵節點｜6 月 24 日 FQ3-26 財報發布</div>
+        <div class="news-body">
+          這是 2026 年最受關注的美光財報。市場將觀察：
+          (1) HBM 訂單能見度能否延伸到 2027 年；
+          (2) FQ4-26 指引是否持續上調；
+          (3) NAND 業務是否止跌回穩。
+          <span class="badge badge-blue" style="margin-left:4px">即將關鍵</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 風險與機會 ══════════════ -->
+  <div class="section-title">投資機會與風險評估</div>
+  <div class="grid-2">
+    <div class="card" style="border-top:3px solid #38a169">
+      <h2><span class="icon">📈</span> 上行理由（Bull Case）</h2>
+      <ul class="bb-list bull">
+        <li>HBM 技術門檻高，三大廠寡占市場，美光是受益者之一</li>
+        <li>輝達 GB200 系列每台伺服器耗用 HBM 達 192GB，需求持續爆量</li>
+        <li>連 5 季大幅超越分析師預期，成長動能強勁</li>
+        <li>淨現金 $3.8B，財務健康，無近期倒閉風險</li>
+        <li>FY2026E 前瞻 P/E 僅 15.6x，相較 AI 題材股算低</li>
+        <li>CHIPS Act 補貼加速美國本土製造擴產</li>
+      </ul>
+    </div>
+    <div class="card" style="border-top:3px solid #e53e3e">
+      <h2><span class="icon">📉</span> 下行風險（Bear Case）</h2>
+      <ul class="bb-list bear">
+        <li>記憶體是高度<strong>週期性產業</strong>，景氣反轉時 EPS 可能腰斬</li>
+        <li>TTM P/S 18.4x、EV/EBITDA 41x，遠超歷史均值，修正幅度恐大</li>
+        <li>三星積極擴產，可能引發供給過剩、價格下跌</li>
+        <li>中美貿易限制風險（對中國出口受限）</li>
+        <li>AI 資本支出若降溫，HBM 需求預期可能下修</li>
+        <li>Goldman Sachs 目標價 $900，低於現價，說明主流機構偏謹慎</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══════════════ 投資結論 ══════════════ -->
+  <div class="section-title">投資人必讀結論</div>
+  <div class="card" style="background:linear-gradient(135deg,#f0fff4,#ebf8ff)">
+    <h2><span class="icon">💡</span> 綜合評估</h2>
+    <div class="grid-3" style="margin-bottom:16px">
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">現價 vs 前瞻 P/E 合理價</div>
+        <div style="font-size:18px;font-weight:700;color:var(--yellow)">些微高估</div>
+        <div class="text-sm text-muted">$936 vs 合理 $900</div>
+      </div>
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">成長動能評分</div>
+        <div style="font-size:18px;font-weight:700;color:var(--green)">極強</div>
+        <div class="text-sm text-muted">Rule of 40 = 112（滿分 40）</div>
+      </div>
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">週期性風險</div>
+        <div style="font-size:18px;font-weight:700;color:var(--red)">高</div>
+        <div class="text-sm text-muted">記憶體歷史波動劇烈</div>
+      </div>
+    </div>
+    <p>
+      <strong>適合的投資人：</strong>理解半導體週期、接受高波動、看好 AI 長線趨勢的投資人。
+      在 HBM 超級週期未見頂前，基本面持續超預期。
+    </p>
+    <p>
+      <strong>不適合的投資人：</strong>追求穩定配息、無法承受 50% 以上回撤、或不熟悉科技股週期的保守投資人。
+    </p>
+    <p>
+      <strong>操作觀察點：</strong>關注 6/24 財報的 FQ4-26 指引。若指引再度大幅超預期（Rev &gt; $38B），多頭動能延續；
+      若指引保守或提及訂單能見度下降，則需重新評估。
+    </p>
+    <div style="background:rgba(214,158,46,0.1);border:1px solid #fbd38d;border-radius:6px;padding:10px;margin-top:8px;font-size:12px">
+      ⚠️ 當前股價已充分反映短期樂觀預期（Goldman Sachs 目標價 $900 仍低於現價）。
+      若 6/24 財報未能超預期或釋出疲軟信號，股價有較大回調空間。<strong>建議等財報確認後再決策。</strong>
+    </div>
+  </div>
+
+  <!-- ══════════════ 新手名詞解釋 ══════════════ -->
+  <div class="glossary">
+    <h3>📖 新手名詞解釋 — 看不懂的詞彙在這裡找</h3>
+    <div class="glossary-grid">
+      <dl class="glossary-item">
+        <dt>EPS（每股盈餘）</dt>
+        <dd>公司賺的錢，除以股票總數。$12.07 = 每一股賺了 12.07 美元。數字越高越賺錢。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>P/E（本益比）</dt>
+        <dd>股價除以 EPS。P/E 15x = 投資人願意為每 $1 獲利支付 $15。越低代表越便宜（相對）。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>P/S（市銷率）</dt>
+        <dd>市值除以營收。P/S 18x = 市值是年營收的 18 倍，歷史均值 2–5x，越高代表越貴。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>YoY（年增率）</dt>
+        <dd>與去年同一季比較的成長率。+196% 表示比去年同期多了將近 3 倍。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>QoQ（季增率）</dt>
+        <dd>與上一季比較的成長率。+75% 表示這一季比上一季多了 75%。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>Beat（超越預期）</dt>
+        <dd>實際結果比分析師的預測更好。大幅 Beat = 大幅超越，通常股價會上漲。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>HBM（高頻寬記憶體）</dt>
+        <dd>為 AI 晶片設計的超高速記憶體，速度是普通記憶體 3–10 倍。美光最重要的成長引擎。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>FCF（自由現金流）</dt>
+        <dd>公司真正賺到、可以自由使用的現金。比 EPS 更難造假，是判斷公司健康度的重要指標。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>DCF（折現現金流）</dt>
+        <dd>把公司未來幾年預計賺的錢，換算成「現在值多少錢」的估值方式。強依賴假設，可能誤差很大。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>GAAP vs Non-GAAP EPS</dt>
+        <dd>GAAP = 官方會計標準（含股票薪酬費用）；Non-GAAP = 公司自定義（排除部分費用）。通常 Non-GAAP 比 GAAP 高。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>財政年度（FY）</dt>
+        <dd>美光的財政年度從 9 月開始。FY2026 = 2025年9月 ~ 2026年8月。FQ = Fiscal Quarter（財季）。</dd>
+      </dl>
+      <dl class="glossary-item">
+        <dt>Rule of 40</dt>
+        <dd>高成長科技公司的健康指標：營收成長率 + FCF 利潤率。總分 ≥ 40 = 健康，≥ 60 = 頂尖。美光現在是 112 分。</dd>
+      </dl>
+    </div>
+  </div>
+
+  <!-- ══════════════ DISCLAIMER ══════════════ -->
+  <div class="disclaimer">
+    ⚠️ <strong>免責聲明：</strong>本報告為個人研究紀錄，僅供學習與參考使用，<strong>不構成任何投資建議</strong>。
+    所有估值模型均基於公開資料及假設，實際結果可能與預測有重大差異。投資有風險，入市前請自行評估風險承受能力。
+    報告日期：2026-06-10｜數據來源：Yahoo Finance、Micron IR、Bloomberg、Seeking Alpha
+  </div>
+
+  <div style="text-align:center;padding:20px;font-size:11px;color:var(--muted)">
+    MU 美光科技 基本面分析報告 · 2026-06-10 · 由 Claude Code 輔助生成
+  </div>
+
+</div>
+</body>
+</html>

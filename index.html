@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>股票基本面分析報告</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    background: #f5f7fa; color: #1a202c; }
+  .header { background: linear-gradient(135deg, #1a365d, #2a4a7f); color: white;
+    padding: 40px 24px; text-align: center; }
+  .header h1 { font-size: 26px; font-weight: 700; }
+  .header p { color: #bee3f8; margin-top: 8px; font-size: 14px; }
+  .container { max-width: 860px; margin: 0 auto; padding: 32px 16px; }
+  .section-title { font-size: 13px; font-weight: 700; color: #718096;
+    text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;
+    padding-left: 10px; border-left: 3px solid #3182ce; }
+  .report-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px; margin-bottom: 32px; }
+  .report-card { background: white; border: 1px solid #e2e8f0; border-radius: 10px;
+    padding: 18px; text-decoration: none; color: inherit; display: block;
+    transition: box-shadow 0.2s, transform 0.2s; }
+  .report-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.12); transform: translateY(-2px); }
+  .report-card .ticker { font-size: 11px; font-weight: 700; color: #3182ce;
+    text-transform: uppercase; letter-spacing: 0.5px; }
+  .report-card .company { font-size: 15px; font-weight: 700; margin: 4px 0; }
+  .report-card .date { font-size: 11px; color: #a0aec0; }
+  .report-card .desc { font-size: 12px; color: #718096; margin-top: 8px; line-height: 1.5; }
+  .report-card .tag { display: inline-block; margin-top: 10px; padding: 2px 8px;
+    background: #ebf8ff; color: #2c5282; border-radius: 4px; font-size: 11px; font-weight: 600; }
+  .footer { text-align: center; padding: 24px; font-size: 11px; color: #a0aec0; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>股票基本面分析報告</h1>
+  <p>個人研究紀錄 · 僅供學習參考 · 不構成投資建議</p>
+</div>
+
+<div class="container">
+
+  <div class="section-title">半導體 / AI 供應鏈</div>
+  <div class="report-grid">
+
+    <a class="report-card" href="MU/valuation_report_2026-06-10.html">
+      <div class="ticker">NASDAQ: MU</div>
+      <div class="company">Micron Technology 美光科技</div>
+      <div class="date">2026-06-10 · 昨收 $935.89</div>
+      <div class="desc">HBM 超級週期深度分析，含 DCF、PEG、EV/EBITDA 等 8 模型估值與逐步推算過程</div>
+      <span class="tag">HBM · AI 記憶體</span>
+    </a>
+
+    <!-- 未來新增報告，複製上方 card 格式 -->
+
+  </div>
+
+  <div style="background:#fffbeb;border:1px solid #fbd38d;border-radius:8px;
+    padding:12px 16px;font-size:12px;color:#744210;margin-top:8px">
+    ⚠️ 本站所有報告為個人學習用途，不構成任何投資建議。投資有風險，請自行判斷。
+  </div>
+</div>
+
+<div class="footer">stock-reports · powered by Claude Code</div>
+
+</body>
+</html>
