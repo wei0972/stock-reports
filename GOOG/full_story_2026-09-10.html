@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOOG Alphabet 完整故事 Full Story 2026-09-10</title>
+<style>
+  :root {
+    --bg: #f5f7fa; --card: #ffffff; --border: #e2e8f0; --text: #1a202c; --muted: #718096;
+    --blue: #3182ce; --blue-light: #ebf8ff; --green: #276749; --green-bg: #f0fff4; --green-border: #9ae6b4;
+    --red: #9b2335; --red-bg: #fff5f5; --red-border: #feb2b2; --yellow: #744210; --yellow-bg: #fffff0;
+    --yellow-border: #faf089; --gray-bg: #f7fafc; --accent: #2b6cb0; --purple: #553c9a; --purple-bg: #faf5ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 768px) { .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px) { .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr; } }
+  .report-header { background: linear-gradient(135deg, #1a365d 0%, #2a4a7f 100%); color: white; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px; }
+  .report-header .company { font-size: 13px; color: #90cdf4; letter-spacing: 1px; text-transform: uppercase; }
+  .report-header h1 { font-size: 28px; font-weight: 700; margin: 6px 0 4px; }
+  .report-header .meta { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 16px; }
+  .report-header .price-box { background: rgba(255,255,255,0.12); border-radius: 8px; padding: 12px 20px; }
+  .report-header .price-label { font-size: 11px; color: #bee3f8; text-transform: uppercase; letter-spacing: 0.5px; }
+  .report-header .price-value { font-size: 26px; font-weight: 700; }
+  .report-header .price-sub { font-size: 12px; color: #bee3f8; margin-top: 2px; }
+  .report-header .info-box { background: rgba(255,255,255,0.08); border-radius: 8px; padding: 12px 20px; }
+  .report-header .info-label { font-size: 11px; color: #90cdf4; text-transform: uppercase; }
+  .report-header .info-value { font-size: 15px; font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+  .card h2 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid var(--blue); display: flex; align-items: center; gap: 8px; }
+  .card h2 .icon { font-size: 16px; }
+  .section-title { font-size: 17px; font-weight: 700; color: var(--accent); margin: 28px 0 14px; padding-left: 10px; border-left: 4px solid var(--blue); }
+  .section-title .step { display:inline-block; background: var(--accent); color:white; font-size:11px; padding:2px 8px; border-radius:10px; margin-right:8px; vertical-align:middle; }
+  .kpi-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; text-align: center; }
+  .kpi-card .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .kpi-card .kpi-value { font-size: 22px; font-weight: 700; margin: 6px 0 4px; }
+  .kpi-card .kpi-sub { font-size: 11px; color: var(--muted); }
+  .kpi-green { border-top: 3px solid #38a169; } .kpi-green .kpi-value { color: #276749; }
+  .kpi-red { border-top: 3px solid #e53e3e; } .kpi-red .kpi-value { color: var(--red); }
+  .kpi-blue { border-top: 3px solid var(--blue); } .kpi-blue .kpi-value { color: var(--accent); }
+  .kpi-yellow { border-top: 3px solid #d69e2e; } .kpi-yellow .kpi-value { color: var(--yellow); }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+  .badge-green { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
+  .badge-red { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+  .badge-yellow { background: var(--yellow-bg); color: var(--yellow); border: 1px solid var(--yellow-border); }
+  .badge-blue { background: var(--blue-light); color: var(--accent); border: 1px solid #bee3f8; }
+  .badge-gray { background: #edf2f7; color: #4a5568; border: 1px solid #e2e8f0; }
+  .badge-purple { background: var(--purple-bg); color: var(--purple); border: 1px solid #d6bcfa; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #2d3748; color: white; padding: 9px 12px; text-align: center; font-weight: 600; white-space: nowrap; font-size: 12px; }
+  th:first-child { text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); text-align: center; white-space: nowrap; }
+  td:first-child { text-align: left; font-weight: 500; }
+  tr:nth-child(even) td { background: #f7fafc; }
+  tr:last-child td { background: #fff8e7; font-weight: 600; }
+  .plain tr:last-child td { background: transparent; font-weight: normal; }
+  .plain tr:nth-child(even) td { background: transparent; }
+  .num-pos { color: #276749; font-weight: 600; } .num-neg { color: var(--red); font-weight: 600; } .num-neutral { color: var(--muted); }
+  .guidance-row td { background: #ebf8ff !important; color: #2c5282; }
+  .val-bar-wrap { margin: 20px 0; }
+  .val-bar-label { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .val-table tr:last-child td { background: transparent !important; font-weight: normal; }
+  .news-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .news-item:last-child { border-bottom: none; }
+  .news-dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+  .news-dot-green { background: #38a169; } .news-dot-red { background: #e53e3e; } .news-dot-yellow { background: #d69e2e; } .news-dot-blue { background: #3182ce; }
+  .news-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .news-body { font-size: 12px; color: var(--muted); }
+  .biz-item { margin-bottom: 12px; }
+  .biz-label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 4px; }
+  .biz-bar { height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; }
+  .biz-bar-fill { height: 100%; border-radius: 5px; }
+  .tip { border-bottom: 1px dashed var(--blue); cursor: help; color: var(--accent); }
+  .bb-list { list-style: none; }
+  .bb-list li { padding: 6px 0; font-size: 13px; padding-left: 20px; position: relative; }
+  .bb-list li::before { position: absolute; left: 0; }
+  .bull li::before { content: "▲"; color: #38a169; } .bear li::before { content: "▼"; color: #e53e3e; }
+  .glossary { background: #f0f4ff; border: 1px solid #bee3f8; border-radius: 10px; padding: 20px; margin-top: 28px; }
+  .glossary h3 { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+  .glossary-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (max-width: 600px) { .glossary-grid { grid-template-columns: 1fr; } }
+  .glossary-item dt { font-size: 12px; font-weight: 700; color: var(--accent); }
+  .glossary-item dd { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .disclaimer { background: #fffbeb; border: 1px solid #fbd38d; border-radius: 8px; padding: 12px 16px; font-size: 11px; color: #744210; margin-top: 24px; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 8px 0; }
+  .text-sm { font-size: 12px; } .text-muted { color: var(--muted); } .mb-8 { margin-bottom: 8px; } .mb-4 { margin-bottom: 4px; }
+  p { margin-bottom: 8px; }
+  .note-green { background:#f0fff4; border:1px solid var(--green-border); border-radius:8px; padding:12px 14px; font-size:12px; }
+  .note-red { background:var(--red-bg); border:1px solid var(--red-border); border-radius:8px; padding:12px 14px; font-size:12px; }
+  .note-yellow { background:#fffbeb; border:1px solid #fbd38d; border-radius:8px; padding:12px 14px; font-size:12px; color:#744210; }
+  .note-blue { background:var(--blue-light); border:1px solid #bee3f8; border-radius:8px; padding:12px 14px; font-size:12px; }
+  .note-purple { background:var(--purple-bg); border:1px solid #d6bcfa; border-radius:8px; padding:12px 14px; font-size:12px; }
+  /* SOP step strip */
+  .sop-strip { display:grid; grid-template-columns: repeat(7,1fr); gap:6px; margin-bottom:20px; }
+  @media (max-width: 768px) { .sop-strip { grid-template-columns: repeat(4,1fr); } }
+  @media (max-width: 480px) { .sop-strip { grid-template-columns: repeat(2,1fr); } }
+  .sop-step { background:white; border:1px solid var(--border); border-radius:8px; padding:8px 6px; text-align:center; font-size:11px; }
+  .sop-step b { display:block; color:var(--accent); font-size:12px; }
+  .sop-step a { color:inherit; text-decoration:none; }
+  /* Story timeline */
+  .story { border-left: 3px solid #bee3f8; margin-left: 8px; padding-left: 18px; }
+  .story-item { position:relative; padding-bottom:14px; }
+  .story-item::before { content:""; position:absolute; left:-25px; top:6px; width:11px; height:11px; border-radius:50%; background:var(--blue); border:2px solid white; box-shadow:0 0 0 1px #bee3f8; }
+  .story-item .when { font-size:11px; color:var(--muted); font-weight:600; }
+  .story-item .what { font-size:13px; }
+  /* calc cards */
+  .calc-card { background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px; overflow:hidden; }
+  .calc-header { padding:12px 18px; display:flex; align-items:center; gap:10px; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  .calc-header .model-name { font-size:15px; font-weight:700; }
+  .calc-header .model-rank { font-size:11px; padding:2px 8px; border-radius:10px; font-weight:600; }
+  .rank-primary { background:#ebf8ff; color:#2c5282; } .rank-aux { background:#f0fff4; color:#276749; } .rank-diag { background:#faf5ff; color:#553c9a; } .rank-story { background:#fff5f5; color:#9b2335; }
+  .calc-body { padding:16px 18px; }
+  .formula-box { background:#f7fafc; border-left:4px solid var(--blue); padding:10px 14px; font-size:12px; border-radius:0 6px 6px 0; margin-bottom:14px; font-family:monospace; line-height:1.8; }
+  .formula-box strong { color:var(--accent); }
+  .calc-steps { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  @media(max-width:600px){ .calc-steps { grid-template-columns:1fr; } }
+  .calc-input { background:#f7fafc; border:1px solid var(--border); border-radius:8px; padding:10px 12px; }
+  .calc-input .ci-title { font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; margin-bottom:8px; letter-spacing:0.5px; }
+  .calc-input table { width:100%; font-size:12px; }
+  .calc-input td { padding:3px 0; border:none; background:transparent !important; white-space:normal; font-weight:normal; }
+  .calc-input td:first-child { color:var(--text); text-align:left; }
+  .calc-input td:last-child { text-align:right; font-weight:600; font-family:monospace; color:var(--accent); }
+  .calc-result { background:linear-gradient(135deg,#ebf8ff,#e6fffa); border:1px solid #bee3f8; border-radius:8px; padding:14px; text-align:center; }
+  .calc-result .res-label { font-size:11px; color:var(--muted); text-transform:uppercase; }
+  .calc-result .res-value { font-size:24px; font-weight:800; color:var(--accent); margin:4px 0; }
+  .calc-result .res-signal { font-size:12px; }
+  .calc-note { background:#fffbeb; border:1px solid #fbd38d; border-radius:6px; padding:10px 12px; font-size:12px; color:#744210; margin-top:8px; }
+  .calc-warn { background:var(--red-bg); border:1px solid var(--red-border); border-radius:6px; padding:10px 12px; font-size:12px; color:var(--red); margin-top:8px; }
+  .dcf-table { width:100%; font-size:11px; border-collapse:collapse; margin-top:6px; }
+  .dcf-table th { background:#2d3748; color:white; padding:5px 8px; font-size:11px; }
+  .dcf-table td { padding:4px 8px; border-bottom:1px solid var(--border); text-align:right; font-family:monospace; background:transparent !important; font-weight:normal; }
+  .dcf-table td:first-child { text-align:center; }
+  .dcf-table tr.stage2 td { background:#f0fff4 !important; }
+  .dcf-table tr.tv-row td { background:#ebf8ff !important; font-weight:700; }
+  .dcf-table tr.total-row td { background:#2d3748 !important; color:white; font-weight:700; }
+  .sens td { font-family:monospace; }
+  .wrap td { white-space: normal; }
+  .sens td.hit { background:#fefcbf !important; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <div class="report-header">
+    <div class="company">NASDAQ: GOOG / GOOGL &nbsp;|&nbsp; 大型科技 — 搜尋廣告 · 雲端 · AI 基礎設施</div>
+    <h1>Alphabet Inc.（Google 母公司）— 完整故事 Full Story</h1>
+    <div style="font-size:12px;color:#bee3f8;margin-top:2px">依 Full Story SOP v1.1 七步工序 ｜ 規模：完整版（≥ CRDO 等級）</div>
+    <div class="meta">
+      <div class="price-box">
+        <div class="price-label">昨日收盤價（2026-09-09，Class C）</div>
+        <div class="price-value">$328.38</div>
+        <div class="price-sub">當日 -2.09%｜52 週區間 $233.38 – $404.47｜YTD 約 +7%</div>
+      </div>
+      <div class="info-box"><div class="info-label">市值</div><div class="info-value">約 $4.05 兆美元</div></div>
+      <div class="info-box"><div class="info-label">報告日期</div><div class="info-value">2026-09-10</div></div>
+      <div class="info-box"><div class="info-label">下次財報（Q3-26）</div><div class="info-value">2026-10-27 ⚡</div></div>
+      <div class="info-box"><div class="info-label">季度股利</div><div class="info-value">$0.22（殖利率 0.27%）</div></div>
+      <div class="info-box"><div class="info-label">分析師共識</div><div class="info-value" style="color:#90cdf4">Strong Buy · 目標價 $428</div></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ SOP STRIP ══════════════ -->
+  <div class="sop-strip">
+    <div class="sop-step"><a href="#s1"><b>工序 1</b>公司與商業模式</a></div>
+    <div class="sop-step"><a href="#s2"><b>工序 2</b>產業與競爭格局</a></div>
+    <div class="sop-step"><a href="#s3"><b>工序 3</b>財務追蹤</a></div>
+    <div class="sop-step"><a href="#s4"><b>工序 4</b>成長引擎與催化劑</a></div>
+    <div class="sop-step"><a href="#s5"><b>工序 5</b>多模型估值</a></div>
+    <div class="sop-step"><a href="#s6"><b>工序 6</b>消息面與風險</a></div>
+    <div class="sop-step"><a href="#s7"><b>工序 7</b>結論與觀察清單</a></div>
+  </div>
+
+  <!-- ══════════════ KPI CARDS ══════════════ -->
+  <div class="grid-4" style="margin-bottom:24px">
+    <div class="kpi-card kpi-blue">
+      <div class="kpi-label">最新季營收（Q2-26）</div>
+      <div class="kpi-value">$119.8B</div>
+      <div class="kpi-sub">年增 +24%，2022 年以來最快</div>
+    </div>
+    <div class="kpi-card kpi-green">
+      <div class="kpi-label">Google Cloud 營收（Q2-26）</div>
+      <div class="kpi-value">$24.8B</div>
+      <div class="kpi-sub">年增 +82%｜待執行訂單 $514B</div>
+    </div>
+    <div class="kpi-card kpi-yellow">
+      <div class="kpi-label">前瞻本益比（FY2027E 核心 EPS）</div>
+      <div class="kpi-value">22.4x</div>
+      <div class="kpi-sub">$328.38 ÷ $14.68</div>
+    </div>
+    <div class="kpi-card kpi-red">
+      <div class="kpi-label">Q2-26 自由現金流</div>
+      <div class="kpi-value">-$5.9B</div>
+      <div class="kpi-sub">20 年來首次轉負｜資本支出 $44.9B</div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 一頁故事 ══════════════ -->
+  <div class="card" style="margin-bottom:8px;background:linear-gradient(135deg,#ebf8ff,#f0fff4)">
+    <h2><span class="icon">📖</span> 一段話講完 GOOG 的故事（2026 年 9 月版）</h2>
+    <p>
+      Alphabet 正在做一件矛盾的事：<strong>本業（搜尋 + YouTube + 雲端）史上最強</strong>，Q2 營收年增 24%、Cloud 年增 82%、待執行訂單 $514B；
+      但為了搶 AI 基礎設施，<strong>2026 年資本支出拉到 $195–205B</strong>（是 2025 年的 2.2 倍），
+      自由現金流 20 年來首次轉負、暫停庫藏股、發債 + 增資 $90B（含巴菲特 $10B）。
+      市場在 2026 年夏天用「連續數月下跌、2015 年以來最長月線連跌」表達不安，直到 9 月初新 AI 模型與反壟斷勝訴才止跌。
+    </p>
+    <p>
+      因此，估值的關鍵問題不是「Google 賺不賺錢」，而是：<strong>「花掉的 $200B 能不能在 2027–2028 年變成 Cloud 營收和 TPU 出貨？」</strong>
+      如果能，現在 22x 前瞻本益比是合理甚至便宜；如果不能，GOOG 就只是一家 FCF 被吃掉、股本被稀釋的成熟公司。
+    </p>
+    <div class="text-sm text-muted">
+      另一個重要細節：Q1、Q2 的 GAAP EPS（$5.11、$9.11）被 SpaceX 與 Anthropic 持股的<strong>帳面重估利得</strong>灌水，
+      本報告全程以「核心 EPS」（剔除投資利得）作估值基準。
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 1 ══════════════ -->
+  <div class="section-title" id="s1"><span class="step">工序 1</span>公司與商業模式 — Alphabet 是做什麼的？</div>
+  <div class="grid-2">
+    <div class="card">
+      <h2><span class="icon">🏢</span> 一家「用免費服務換注意力、再賣廣告」的公司</h2>
+      <p>Alphabet 成立於 1998 年（Google），2015 年改組為控股公司。核心是全球最大的<strong>搜尋引擎</strong>與<strong>影音平台（YouTube）</strong>，
+      靠廣告賺錢；旁邊長出了 <strong>Google Cloud</strong>（賣算力與 AI 給企業）、<strong>訂閱與硬體</strong>（YouTube Premium、Google One、Pixel、Play 商店）、
+      以及 <strong>Other Bets</strong>（Waymo 自駕、Verily 等）。</p>
+      <p><strong>2026 年的三個新身分：</strong></p>
+      <p>① <strong>AI 模型公司</strong>：Gemini App 8 月突破 10 億月活躍用戶，是 Google 史上成長最快的產品。<br>
+      ② <strong>AI 晶片公司</strong>：自研 TPU（第七代 Ironwood）開始賣給外部客戶（Anthropic、Meta），Q2 財報首次出現「TPU 系統銷售」成本項目。<br>
+      ③ <strong>創投巨頭</strong>：持有 SpaceX 約 4.9–6.1%（市值約 $94B）與 Anthropic 約 14%（依 $965B 估值約 $135B）。</p>
+      <hr style="margin:12px 0">
+      <div class="text-sm text-muted">
+        <strong>股票代號：</strong>GOOGL（Class A，有投票權）與 GOOG（Class C，無投票權），價格幾乎相同。本報告使用 GOOG 收盤價。<br>
+        <strong>財政年度：</strong>與日曆年一致（Q1 = 1–3 月）。
+      </div>
+    </div>
+    <div class="card">
+      <h2><span class="icon">📊</span> 營收組成（Q2-26，總營收 $119.8B）</h2>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>Google Search &amp; other</strong> 搜尋廣告</span><span style="color:var(--accent)"><strong>$63.3B · 53%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:53%;background:#3182ce"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">年增 +17%。AI Overviews / AI Mode 反而帶來更多可變現查詢</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>Google Cloud</strong> 雲端與 AI 基礎設施</span><span style="color:#38a169"><strong>$24.8B · 21%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:21%;background:#38a169"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">年增 +82%，營業利益 $8.8B（利潤率 35%）。成長引擎</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>訂閱、平台與裝置</strong>（YouTube Premium、Google One、Play、Pixel）</span><span style="color:#805ad5"><strong>$12.9B · 11%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:11%;background:#805ad5"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">年增 +15%，訂閱成長快於廣告</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>YouTube 廣告</strong></span><span style="color:#d69e2e"><strong>$11.1B · 9%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:9%;background:#d69e2e"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">年增 +13%，Shorts 與電視螢幕觀看驅動</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>Google Network</strong>（第三方網站聯播廣告）</span><span style="color:#a0aec0"><strong>$7.3B · 6%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:6%;background:#a0aec0"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">年減 -1%，唯一衰退業務（AI 改變開放網頁流量）</div>
+      </div>
+      <div class="biz-item">
+        <div class="biz-label"><span><strong>Other Bets</strong>（Waymo 等）</span><span style="color:#718096"><strong>$0.4B · 0.3%</strong></span></div>
+        <div class="biz-bar"><div class="biz-bar-fill" style="width:1%;background:#718096"></div></div>
+        <div class="text-sm text-muted" style="margin-top:3px">營業虧損 $1.8B；Waymo 估值 $126B，未反映在營收</div>
+      </div>
+      <hr style="margin:14px 0">
+      <div class="text-sm text-muted">
+        <strong>賺錢結構：</strong>Google Services（搜尋+YouTube+訂閱）貢獻約 85% 營業利益；Cloud 已從「拖油瓶」變成第二獲利引擎（Q2 營業利益 $8.8B vs 去年 $2.8B）。
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2><span class="icon">🧭</span> 商業模式一張圖：錢從哪來、往哪去</h2>
+    <div class="grid-3">
+      <div class="note-blue">
+        <strong>💰 現金來源（TTM 營業現金流 $185.7B）</strong><br>
+        • 搜尋與 YouTube 廣告：全球約 85 億次/日查詢的變現機器，營業利潤率 40%+<br>
+        • Cloud：AI 訓練/推論算力租賃 + Gemini 企業版 + Workspace<br>
+        • 訂閱：YouTube Premium/Music、Google One、Play 抽成
+      </div>
+      <div class="note-yellow">
+        <strong>🏗️ 現金去向（2026E 資本支出 $195–205B）</strong><br>
+        • 資料中心、TPU 與 GPU 伺服器、電力與土地<br>
+        • 2027 年資本支出「將顯著增加」（CFO 原話）<br>
+        • 資金缺口靠：發債（LT 債務 $46.5B → $98.2B）+ 增資 $90B + 暫停庫藏股
+      </div>
+      <div class="note-green">
+        <strong>🎯 預期回報（2027–2028）</strong><br>
+        • Cloud 待執行訂單 $514B，管理層稱「略多於一半」將在 24 個月內認列<br>
+        • TPU 硬體銷售收入主要在 FY2027 認列（Anthropic 最多 100 萬顆、$40B 合約）<br>
+        • Gemini 10 億用戶的訂閱與廣告變現
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 2 ══════════════ -->
+  <div class="section-title" id="s2"><span class="step">工序 2</span>產業與競爭格局 — 四條戰線同時開打</div>
+  <div class="card">
+    <h2><span class="icon">⚔️</span> Alphabet 的四個戰場與對手</h2>
+    <div class="table-wrap">
+      <table class="plain wrap">
+        <thead>
+          <tr><th>戰場</th><th>Alphabet 的位置</th><th>主要對手</th><th>2026 年態勢</th><th>對股價的意義</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>① 搜尋 / 消費者 AI</strong></td>
+            <td>全球搜尋市占約 90%；Gemini App 10 億 MAU；AI Mode 10 億 MAU、7,500 萬 DAU</td>
+            <td>OpenAI（ChatGPT）、Microsoft Bing/Copilot、Perplexity、Meta AI</td>
+            <td><span class="badge badge-green">守住並反攻</span><br><span class="text-sm">搜尋營收連 4 季雙位數成長，AI Overviews 頁面出現廣告比例從 3% 升到 25%</span></td>
+            <td class="text-sm">「AI 殺死 Google 搜尋」的空頭劇本目前被數字否定，但仍是最大長期風險</td>
+          </tr>
+          <tr>
+            <td><strong>② 雲端 / AI 基礎設施</strong></td>
+            <td>全球第三大雲（Q2 營收 $24.8B），但成長率（+82%）遠超 AWS 與 Azure</td>
+            <td>Amazon AWS、Microsoft Azure、Oracle OCI、CoreWeave</td>
+            <td><span class="badge badge-green">加速追趕</span><br><span class="text-sm">待執行訂單 $155B（Q3-25）→ $240B → $460B → $514B（Q2-26），一年翻 3 倍以上</span></td>
+            <td class="text-sm">Cloud 是「$200B 資本支出」能否回本的主戰場</td>
+          </tr>
+          <tr>
+            <td><strong>③ AI 晶片（TPU vs GPU）</strong></td>
+            <td>唯一自研晶片達到量產外售規模的雲廠；第七代 Ironwood 由 Broadcom 協作</td>
+            <td>NVIDIA（GPU）、AMD、Amazon Trainium、Microsoft Maia</td>
+            <td><span class="badge badge-blue">從自用走向外售</span><br><span class="text-sm">Anthropic 承諾最多 100 萬顆 TPU；Meta 簽下數十億美元合約；Apollo/Blackstone 安排 $36B 融資買 TPU 租給 Anthropic</span></td>
+            <td class="text-sm">若 TPU 外售成形，Alphabet 多一條「NVIDIA 式」高毛利硬體收入</td>
+          </tr>
+          <tr>
+            <td><strong>④ 自動駕駛</strong></td>
+            <td>Waymo：14 個城市付費營運，每週 50 萬趟付費行程，目標年底 100 萬趟</td>
+            <td>Tesla Robotaxi、Zoox（Amazon）、中國業者（百度 Apollo、小馬）</td>
+            <td><span class="badge badge-green">明顯領先</span><br><span class="text-sm">2026 年 2 月募資 $16B，估值 $126B</span></td>
+            <td class="text-sm">目前只在 SOTP 估值裡看得到價值；營收貢獻仍小</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note-blue" style="margin-top:14px">
+      <strong>📌 產業結構的關鍵變化：</strong>2026 年超大型雲廠（Alphabet、Microsoft、Amazon、Meta）合計資本支出逼近 $700B。
+      Alphabet 的差異在於<strong>「垂直整合」</strong>：自己有模型（Gemini）、自己有晶片（TPU）、自己有資料中心與海底電纜、自己有分發通路（搜尋 / Android / YouTube / Chrome）。
+      這是多頭認為 Alphabet 單位算力成本最低、最終利潤率最高的核心論點。
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card">
+      <h2><span class="icon">🏛️</span> 監管戰線：2026 年連贏兩場</h2>
+      <div class="story">
+        <div class="story-item"><div class="when">2024-08</div><div class="what">聯邦法院判定 Google 在搜尋市場非法壟斷（Mehta 法官）</div></div>
+        <div class="story-item"><div class="when">2025-04</div><div class="what">Brinkema 法官判定 Google 在廣告技術（AdX + 發布商廣告伺服器）非法壟斷</div></div>
+        <div class="story-item"><div class="when">2025-09</div><div class="what">搜尋案救濟判決：<strong>不必出售 Chrome</strong>，只需分享部分資料、禁止獨家預設協議</div></div>
+        <div class="story-item"><div class="when">2026-09-02</div><div class="what">廣告技術案救濟判決：<strong>不必出售 AdX</strong>，改採行為救濟（資料共享、公平接取）。30 天內提交最終判決</div></div>
+      </div>
+      <div class="note-green" style="margin-top:6px">
+        兩大拆分風險同時解除，是 2026 年 9 月股價止跌的原因之一。剩餘風險：歐盟 DMA 罰款、日本/英國調查、Epic 案對 Play 商店抽成的限制。
+      </div>
+    </div>
+    <div class="card">
+      <h2><span class="icon">🧪</span> 模型競賽：Gemini 的節奏問題</h2>
+      <p class="text-sm">2026 年 Google 在模型上「量多但旗艦遲到」：</p>
+      <ul class="bb-list" style="font-size:12px">
+        <li style="padding-left:0">• I/O 2026（5 月）：Gemini App 9 億 MAU；CEO 預告 Gemini 3.5 Pro 於 6 月推出</li>
+        <li style="padding-left:0">• 6–9 月：3.5 Pro 未如期問世；改推三款 Flash 模型（含 9 月初 Gemini 3.8 Flash，主打便宜的程式碼與企業任務）與政府/企業專用資安模型</li>
+        <li style="padding-left:0">• Gemini 4：仍在訓練中，預測市場估 10 月底前推出機率約 68%、11 月底前 85%</li>
+        <li style="padding-left:0">• 對手：OpenAI、Anthropic（Google 持股 14%、也是最大 TPU 客戶）持續推出旗艦模型</li>
+      </ul>
+      <div class="note-yellow" style="margin-top:8px">
+        微妙之處：Anthropic 既是 Google 的<strong>競爭者</strong>（模型）、<strong>客戶</strong>（Cloud/TPU）、又是<strong>投資標的</strong>（14% 持股）。Anthropic 越強，Alphabet 的 Cloud 營收與帳面利得越高，但 Gemini 的相對地位越弱。
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 3 ══════════════ -->
+  <div class="section-title" id="s3"><span class="step">工序 3</span>財務追蹤 — 近 6 季完整表 + 現金流體檢</div>
+  <div class="card">
+    <h2><span class="icon">📋</span> 季度獲利與營收 — 完整追蹤表（近 6 季 + 下季共識）</h2>
+    <p class="text-sm text-muted mb-8">
+      <span class="tip" title="EPS = 每股盈餘。GAAP 為官方會計數字；「核心」為本報告剔除 SpaceX / Anthropic 等投資的未實現重估利得後的估算值。">EPS</span> 列出 GAAP 與「核心」兩種。
+      YoY = 與去年同季比；QoQ = 與上一季比。<span class="badge badge-blue" style="margin-left:4px">共識</span> = 財報前分析師平均預期。
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>季度</th><th>EPS<br>GAAP</th><th>EPS<br>核心（估）</th><th>核心 EPS<br>YoY</th><th>營收<br>（B）</th><th>營收<br>YoY</th><th>營收<br>QoQ</th><th>Cloud 營收<br>（YoY）</th><th>分析師共識<br>（財報前）</th><th>Beat / Miss</th><th>達成情況</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025 Q1</td><td>$2.81</td><td>~$2.25</td><td class="num-pos">+19%</td><td>$90.2</td><td class="num-pos">+12%</td><td class="num-neg">-6%</td><td>$12.3B（+28%）</td><td>EPS $2.01 / Rev $89.1B</td><td>EPS <span class="num-pos">+40%</span> / Rev <span class="num-pos">+1.3%</span></td><td><span class="badge badge-green">Beat</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q2</td><td>$2.31</td><td>$2.31</td><td class="num-pos">+22%</td><td>$96.4</td><td class="num-pos">+14%</td><td class="num-pos">+7%</td><td>$13.6B（+32%）</td><td>EPS $2.18 / Rev $94.0B</td><td>EPS <span class="num-pos">+6%</span> / Rev <span class="num-pos">+2.6%</span></td><td><span class="badge badge-green">Beat</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q3</td><td>$2.87</td><td>~$2.60</td><td class="num-pos">+22%</td><td>$102.3</td><td class="num-pos">+16%</td><td class="num-pos">+6%</td><td>$15.2B（+34%）</td><td>EPS $2.29 / Rev $99.9B</td><td>EPS <span class="num-pos">+25%</span> / Rev <span class="num-pos">+2.4%</span></td><td><span class="badge badge-green">大幅 Beat</span></td>
+          </tr>
+          <tr>
+            <td>2025 Q4</td><td>$2.82</td><td>$2.82</td><td class="num-pos">+31%</td><td>$113.8</td><td class="num-pos">+18%</td><td class="num-pos">+11%</td><td>$17.7B（+48%）</td><td>EPS $2.63 / Rev $111.4B</td><td>EPS <span class="num-pos">+7%</span> / Rev <span class="num-pos">+2.1%</span></td><td><span class="badge badge-green">Beat</span></td>
+          </tr>
+          <tr>
+            <td>2026 Q1</td><td>$5.11 ⚠️</td><td>~$2.67</td><td class="num-pos">+19%</td><td>$109.9</td><td class="num-pos">+22%</td><td class="num-neg">-3%</td><td>$20.0B（+63%）</td><td>EPS $2.62 / Rev $106.8B</td><td>GAAP <span class="num-pos">+95%</span> / Rev <span class="num-pos">+2.9%</span></td><td><span class="badge badge-green">Beat（含 $37.7B 利得）</span></td>
+          </tr>
+          <tr>
+            <td>2026 Q2</td><td>$9.11 ⚠️</td><td>$2.85</td><td class="num-pos">+23%</td><td>$119.8</td><td class="num-pos">+24%</td><td class="num-pos">+9%</td><td>$24.8B（+82%）</td><td>核心 EPS $2.89 / Rev $116.9B</td><td>核心 <span class="num-neg">-1.4%</span> / Rev <span class="num-pos">+2.5%</span></td><td><span class="badge badge-yellow">營收 Beat，核心 EPS 小 Miss</span></td>
+          </tr>
+          <tr class="guidance-row">
+            <td>2026 Q3 🔜</td><td colspan="2"><em>核心 $2.93–3.02<br><span class="text-sm">（共識區間）</span></em></td><td class="num-pos">~+15%</td><td><em>~$127B<br><span class="text-sm">（本報告估 +24%）</span></em></td><td class="num-pos">~+24%</td><td class="num-pos">~+6%</td><td>~$29B（+90%）估</td><td>待公布</td><td>待公布</td><td><span class="badge badge-yellow">⏳ 10/27 待報</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;font-size:11px;color:var(--muted)">
+      ▸ 營收連續 6 季超越共識，且成長率逐季加速（+12% → +24%），對一家年營收 $4,500 億的公司極為罕見<br>
+      ▸ ⚠️ 2026 Q1/Q2 GAAP EPS 含 $37.7B、$99.0B 的股權投資未實現利得（SpaceX 6 月 IPO、Anthropic 估值 $380B → $965B）。核心 EPS 為本報告以 21% 稅率、約 12.3B 股數扣除後的估算<br>
+      ▸ Q2 核心 EPS 小幅低於共識，主因折舊、AI 人才薪酬（R&D +32%）與 TPU 系統銷售的存貨成本上升<br>
+      ▸ Alphabet 不提供財測，Q3 數字為分析師共識與本報告推估
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2><span class="icon">💸</span> 現金流體檢 — 「FCF 去哪了？」（近 4 季）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>季度</th><th>營業現金流 OCF</th><th>資本支出 Capex</th><th>自由現金流 FCF</th><th>FCF 利潤率</th><th>庫藏股</th><th>股利</th><th>備註</th></tr></thead>
+        <tbody>
+          <tr><td>2025 Q3</td><td>$48.4B</td><td>$24.0B</td><td class="num-pos">$24.5B</td><td>24%</td><td>~$11B</td><td>$2.5B</td><td class="text-sm">Cloud 待執行訂單 $155B</td></tr>
+          <tr><td>2025 Q4</td><td>$52.4B</td><td>$27.9B</td><td class="num-pos">$24.5B</td><td>22%</td><td>~$10B</td><td>$2.5B</td><td class="text-sm">2026 Capex 首次指引 $175–185B</td></tr>
+          <tr><td>2026 Q1</td><td>$45.8B</td><td>$35.7B</td><td class="num-pos">$10.1B</td><td>9%</td><td>縮減</td><td>$2.4B</td><td class="text-sm">發債 $20B + £5.5B + CHF3.1B；Capex 上修至 $180–190B</td></tr>
+          <tr><td>2026 Q2</td><td>$39.1B</td><td>$44.9B</td><td class="num-neg">-$5.9B</td><td class="num-neg">-5%</td><td class="num-neg">$0（暫停）</td><td>$2.7B</td><td class="text-sm">發債 $20.3B + 增資 $49.6B；Capex 上修至 $195–205B</td></tr>
+          <tr><td><strong>TTM 合計</strong></td><td><strong>$185.7B</strong></td><td><strong>$132.5B</strong></td><td><strong>$53.2B</strong></td><td><strong>11.9%</strong></td><td colspan="3" class="text-sm">對照：2025 全年 OCF $164.7B、Capex $91.5B、FCF $73.3B（FCF 利潤率 18%）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid-2" style="margin-top:14px">
+      <div class="note-red">
+        <strong>⚠️ 空頭看到的：</strong>營業現金流年增約 40%，但資本支出年增約 100%，FCF 從每季 $24B 掉到負數。
+        2026 全年若 Capex $200B、OCF 約 $190B，全年 FCF 將接近零；2027 年 Capex 還要「顯著增加」。
+        公司已用發債 $50B+、增資 $90B、暫停庫藏股來補洞——這在 Alphabet 歷史上前所未見。
+      </div>
+      <div class="note-green">
+        <strong>✅ 多頭看到的：</strong>這不是「燒錢」而是「投資」——資本支出的絕大多數是有客戶合約背書的 AI 算力（待執行訂單 $514B，是 TTM Cloud 營收的 6.6 倍）。
+        營業利益率仍在擴張（Q2 34%，年增 2 個百分點），代表折舊上升被營收成長吸收。
+        淨現金約 $144B、信評 AA+，融資成本極低。
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title" style="margin-top:20px">關鍵財務指標（基於昨日收盤 $328.38）</div>
+  <div class="grid-3">
+    <div class="card">
+      <h2><span class="icon">💰</span> 獲利能力（TTM = 2025Q3–2026Q2）</h2>
+      <table class="val-table plain" style="font-size:12px">
+        <tr><td>TTM 營收</td><td style="text-align:right;font-weight:600">$445.8B</td></tr>
+        <tr><td>TTM 營業利益 / 利潤率</td><td style="text-align:right;font-weight:600">$147.6B / 33%</td></tr>
+        <tr><td>TTM GAAP EPS（含投資利得）</td><td style="text-align:right">$19.91 ⚠️</td></tr>
+        <tr><td>TTM 核心 EPS（估）</td><td style="text-align:right;font-weight:600">$11.21</td></tr>
+        <tr><td>FY2026E 核心 EPS（本報告估）</td><td style="text-align:right;font-weight:600">~$11.9</td></tr>
+        <tr><td>FY2027E EPS（分析師共識）</td><td style="text-align:right;font-weight:600">$14.68（Wolfe $15.89）</td></tr>
+        <tr><td>FY2026E / FY2027E 營收（共識）</td><td style="text-align:right;font-weight:600">$497.7B / $585.6B</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2><span class="icon">📏</span> 估值倍數</h2>
+      <table class="val-table plain" style="font-size:12px">
+        <tr><td>前瞻 P/E（FY2027E $14.68）</td><td style="text-align:right"><strong>22.4x</strong></td></tr>
+        <tr><td>前瞻 P/E（FY2026E 核心 $11.9）</td><td style="text-align:right">27.6x</td></tr>
+        <tr><td>TTM P/E（GAAP，被利得壓低）</td><td style="text-align:right;color:var(--muted)">16.5x（失真）</td></tr>
+        <tr><td>TTM P/E（核心）</td><td style="text-align:right">29.3x</td></tr>
+        <tr><td>P/S（TTM）</td><td style="text-align:right;color:var(--yellow)"><strong>9.1x</strong>（10 年均值約 6x）</td></tr>
+        <tr><td>EV/EBITDA（TTM）</td><td style="text-align:right">22.5x</td></tr>
+        <tr><td>FCF Yield（TTM）</td><td style="text-align:right;color:var(--red)"><strong>1.3%</strong> ⚠️</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2><span class="icon">🏦</span> 資產負債（2026-06-30）</h2>
+      <table class="val-table plain" style="font-size:12px">
+        <tr><td>市值（12.35B 股 × $328.38）</td><td style="text-align:right;font-weight:600">$4,055B</td></tr>
+        <tr><td>現金 + 短期有價證券</td><td style="text-align:right;color:var(--green)"><strong>$242.5B</strong></td></tr>
+        <tr><td>長期債務</td><td style="text-align:right;color:var(--red)">$98.2B（去年底 $46.5B）</td></tr>
+        <tr><td>淨現金</td><td style="text-align:right;color:var(--green)"><strong>+$144B</strong></td></tr>
+        <tr><td>企業價值 EV</td><td style="text-align:right">$3,911B</td></tr>
+        <tr><td>SpaceX 持股（6/30 公允價值）</td><td style="text-align:right">$94.0B</td></tr>
+        <tr><td>Anthropic 持股（14% × $965B）</td><td style="text-align:right">~$135B（未上市）</td></tr>
+      </table>
+      <div class="text-sm text-muted" style="margin-top:6px">※ 現金數字包含 6 月增資後款項；SpaceX 於 6 月上市後持股是否計入「短期有價證券」以 10-Q 附註為準。</div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 4 ══════════════ -->
+  <div class="section-title" id="s4"><span class="step">工序 4</span>成長引擎與催化劑 — $200B 要變成什麼？</div>
+  <div class="card">
+    <h2><span class="icon">🚀</span> 引擎 1：Google Cloud — 待執行訂單一年翻三倍</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>季度</th><th>Cloud 營收</th><th>YoY</th><th>營業利益</th><th>利潤率</th><th>待執行訂單 Backlog</th><th>Backlog / 年化營收</th></tr></thead>
+        <tbody>
+          <tr><td>2025 Q3</td><td>$15.2B</td><td class="num-pos">+34%</td><td>$3.6B</td><td>24%</td><td>$155B</td><td>2.5x</td></tr>
+          <tr><td>2025 Q4</td><td>$17.7B</td><td class="num-pos">+48%</td><td>$5.3B</td><td>30%</td><td>$240B</td><td>3.4x</td></tr>
+          <tr><td>2026 Q1</td><td>$20.0B</td><td class="num-pos">+63%</td><td>~$6.5B（估）</td><td>~32%</td><td>$460B+</td><td>5.7x</td></tr>
+          <tr><td>2026 Q2</td><td>$24.8B</td><td class="num-pos">+82%</td><td>$8.8B</td><td>35%</td><td>$514B</td><td>5.2x</td></tr>
+          <tr><td><strong>TTM</strong></td><td><strong>$77.7B</strong></td><td class="num-pos"><strong>+58%</strong></td><td><strong>~$24B</strong></td><td><strong>31%</strong></td><td colspan="2" class="text-sm">管理層：略多於一半的 backlog 在 24 個月內認列 → 隱含 2027 Cloud 營收 $150B+</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note-blue" style="margin-top:12px">
+      <strong>為什麼這是主線？</strong>Q2 Cloud 營收年增 $11.2B，佔 Alphabet 整體營收增量（$23.4B）的一半。
+      若 backlog 兌現，Cloud 在 2027 年營收約 $150B、營業利益 $50B+，本身就值 $1 兆以上（見工序 5 的 SOTP）。
+      風險在於「產能受限」——Q1 財報明言 Cloud 成長受限於算力供給，這正是資本支出狂飆的理由。
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card">
+      <h2><span class="icon">🔩</span> 引擎 2：TPU 外售 — 從自用晶片到「第二個 NVIDIA」？</h2>
+      <ul class="bb-list bull" style="font-size:12px">
+        <li><strong>Anthropic：</strong>2025-10 宣布最多 100 萬顆 TPU、5 GW、五年 $40B；2026-05 Apollo/Blackstone 安排 $36B 債務融資購買 TPU 租給 Anthropic，Broadcom 擔保部分付款</li>
+        <li><strong>Meta：</strong>2026-02 報導簽下數十億美元 TPU 合約；Google 並洽談 SSI、xAI、OpenAI</li>
+        <li><strong>供應鏈證據：</strong>Broadcom FQ3 AI 半導體營收年增 221%，Ironwood 已大量出貨；FQ4 指引 AI 晶片營收約 $21.7B</li>
+        <li><strong>認列時點：</strong>管理層表示 TPU 硬體銷售 FY2026 只有小額、<strong>主要在 FY2027 認列</strong>，且季間波動大</li>
+      </ul>
+      <div class="note-yellow" style="margin-top:8px">
+        會計提醒：TPU 硬體銷售屬「產品收入」，毛利率低於雲端租賃；Q2 財報的「其他營收成本」年增 22% 已出現 TPU 存貨成本。市場尚未替這條收入定價，是 2027 年的潛在驚喜來源。
+      </div>
+    </div>
+    <div class="card">
+      <h2><span class="icon">🤖</span> 引擎 3：Gemini 與搜尋變現 — 10 億用戶怎麼賺錢</h2>
+      <ul class="bb-list bull" style="font-size:12px">
+        <li><strong>Gemini App：</strong>4 億（2025-05）→ 7.5 億（2025-Q4）→ 9 億（I/O 2026）→ <strong>10 億 MAU（2026-08）</strong></li>
+        <li><strong>AI Overviews：</strong>25 億+ 月用戶；出現廣告的結果頁比例從 3% 升至 25.5%</li>
+        <li><strong>AI Mode：</strong>一年內達 10 億 MAU、7,500 萬 DAU；長句查詢創造過去無法變現的新廣告庫存</li>
+        <li><strong>企業：</strong>約 90% 的財星 100 大企業使用 Gemini Enterprise；付費 MAU 季增 40%</li>
+        <li><strong>訂閱：</strong>Google One AI 方案推動「訂閱、平台與裝置」年增 15%，成長快於廣告</li>
+      </ul>
+      <div class="note-green" style="margin-top:8px">
+        數字回答了 2023–2025 年最大的空頭問題：AI 沒有侵蝕搜尋，反而讓搜尋營收成長率從 +10% 加速到 +17–19%。
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card">
+      <h2><span class="icon">🚗</span> 引擎 4：Waymo — 每週 50 萬趟，目標 100 萬</h2>
+      <table class="plain" style="font-size:12px">
+        <tr><td>2025-02</td><td style="text-align:right">每週 20 萬趟付費行程</td></tr>
+        <tr><td>2026-02</td><td style="text-align:right">募資 $16B，投後估值 <strong>$126B</strong>（Alphabet 領投）</td></tr>
+        <tr><td>2026-03</td><td style="text-align:right">每週 50 萬趟，10 個城市</td></tr>
+        <tr><td>2026-07</td><td style="text-align:right">新增 4 城達 14 城，全無人駕駛</td></tr>
+        <tr><td>2026 目標</td><td style="text-align:right"><strong>每週 100 萬趟付費行程</strong></td></tr>
+      </table>
+      <div class="text-sm text-muted" style="margin-top:8px">以每趟約 $20 估算，100 萬趟/週 ≈ 年營收 $1B，對 Alphabet 營收仍微不足道；價值在於「自駕市場領先者」的選擇權，本報告在 SOTP 以 $126B 計入。</div>
+    </div>
+    <div class="card">
+      <h2><span class="icon">💎</span> 引擎 5：投資組合 — SpaceX + Anthropic 約 $230B</h2>
+      <table class="plain" style="font-size:12px">
+        <tr><td>SpaceX</td><td style="text-align:right">2015 年投資約 $0.9B → 2026-06 上市（估值 $1.77T）→ 持股公允價值 <strong>$94.0B</strong>（有鎖定期）</td></tr>
+        <tr><td>Anthropic</td><td style="text-align:right">持股約 14%；2026-05 H-1 輪估值 $965B → 持股約 <strong>$135B</strong></td></tr>
+        <tr><td>Anthropic IPO</td><td style="text-align:right">6/1 秘密遞件；市場預期 10 月上市，目標估值最高 $2T → 持股可達 $280B</td></tr>
+        <tr><td>合計佔市值</td><td style="text-align:right"><strong>約 5.7%</strong>（若 Anthropic 以 $2T 上市則約 9%）</td></tr>
+      </table>
+      <div class="note-yellow" style="margin-top:8px">
+        雙面刃：這些持股讓 GAAP EPS 大幅波動（Q2 一季貢獻 $99B 利得），且未來下跌時同樣會產生帳面虧損。估值時應「一次性」計入資產，而非當作經常性獲利。
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2><span class="icon">📅</span> 催化劑時間表（2026 Q4 – 2027）</h2>
+    <div class="table-wrap">
+      <table class="plain wrap">
+        <thead><tr><th>時間</th><th>事件</th><th>多頭期待</th><th>空頭擔心</th></tr></thead>
+        <tbody>
+          <tr><td>2026-09 / 10</td><td>Gemini 4 發布（預測市場：10 月底前 68%）</td><td class="text-sm">重奪模型排行榜第一，證明 $200B 沒白花</td><td class="text-sm">再延期 → 「Google 落後」敘事回歸</td></tr>
+          <tr><td>2026-10（預期）</td><td>Anthropic IPO</td><td class="text-sm">持股市值透明化、可能 $280B；Cloud/TPU 最大客戶資金無虞</td><td class="text-sm">IPO 後估值回落 → GAAP 帳面虧損</td></tr>
+          <tr><td>2026-10-27</td><td>Q3 財報</td><td class="text-sm">Cloud +85–90%、backlog 突破 $550B、2027 Capex 給出具體數字</td><td class="text-sm">FCF 連續兩季為負、Capex 再上修、核心 EPS 再 miss</td></tr>
+          <tr><td>2026 Q4</td><td>廣告技術案最終判決；Waymo 100 萬趟</td><td class="text-sm">行為救濟落地，監管折價消失</td><td class="text-sm">DOJ 上訴</td></tr>
+          <tr><td>2027 全年</td><td>TPU 硬體收入認列；Cloud backlog 兌現</td><td class="text-sm">Cloud 營收 $150B+、TPU 外售 $20B+ → FCF 回升</td><td class="text-sm">2027 Capex $250B+ 讓 FCF 繼續為零</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 5 ══════════════ -->
+  <div class="section-title" id="s5"><span class="step">工序 5</span>多模型估值 — 合理價在哪？</div>
+  <div class="card">
+    <h2><span class="icon">🎯</span> 九模型估值彙整（現價 $328.38）</h2>
+    <p class="text-sm text-muted mb-8">
+      估值模型各有假設，沒有「絕對正確」的合理價。所有模型一律使用<strong>核心 EPS</strong>（剔除投資利得）、TTM 財務數字與 12.35B 股數。
+    </p>
+    <div class="val-bar-wrap">
+      <div class="val-bar-label">
+        <span>保守 $150</span><span>$220</span><span>$290</span><span>$360</span><span>$430</span><span>樂觀 $500</span>
+      </div>
+      <div style="position:relative;height:30px;border-radius:12px;background:linear-gradient(to right,#fc8181 0%,#f6e05e 30%,#68d391 50%,#63b3ed 72%,#9f7aea 100%)">
+        <div style="position:absolute;left:51%;top:0;width:3px;height:100%;background:#1a202c;border-radius:2px"></div>
+        <div style="position:absolute;left:51%;transform:translateX(-50%);top:-22px;font-size:12px;font-weight:700;color:#1a202c;white-space:nowrap">★ 現價 $328</div>
+        <div style="position:absolute;left:79%;top:0;width:2px;height:100%;background:#553c9a;border-radius:2px;opacity:.7"></div>
+        <div style="position:absolute;left:79%;transform:translateX(-50%);top:32px;font-size:10px;color:#553c9a;white-space:nowrap">分析師目標 $428</div>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:22px;font-size:10px;color:var(--muted)">
+        <span style="color:var(--red)">● 傳統倍數（FCF/P/S）</span>
+        <span style="color:#744210">● 現金流折現</span>
+        <span style="color:var(--green)">● SOTP / 前瞻 P/E</span>
+        <span style="color:var(--blue)">● 分析師共識</span>
+        <span style="color:#553c9a">● 超樂觀情境</span>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:20px">
+      <table>
+        <thead><tr><th>估值模型</th><th>估算合理價</th><th>與現價差距</th><th>訊號</th><th>適用情境</th><th>新手說明</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Forward P/E</strong></td><td>$352</td><td class="num-pos">+7%</td><td><span class="badge badge-green">BUY（小幅）</span></td><td>有獲利的成長股<br><span class="text-sm text-muted">⭐ 主要模型</span></td><td class="text-sm text-muted">FY2027E EPS $14.68 × 24x（GOOG 十年均值）</td></tr>
+          <tr><td><strong>SOTP 分部加總</strong></td><td>$319</td><td class="num-neg">-3%</td><td><span class="badge badge-yellow">HOLD</span></td><td>多事業體集團<br><span class="text-sm text-muted">⭐ 主要模型（故事型）</span></td><td class="text-sm text-muted">搜尋 + Cloud + Waymo + SpaceX/Anthropic 持股 + 淨現金分開算</td></tr>
+          <tr><td><strong>PEG Ratio</strong></td><td>$264</td><td class="num-neg">-20%</td><td><span class="badge badge-yellow">HOLD</span></td><td>高成長股<br><span class="text-sm text-muted">主要模型</span></td><td class="text-sm text-muted">現值 PEG 1.24；Lynch 標準 1.0 才算便宜，&gt;2 才算貴</td></tr>
+          <tr><td><strong>DCF 折現現金流</strong></td><td>$307</td><td class="num-neg">-7%</td><td><span class="badge badge-yellow">HOLD</span></td><td>FCF 為正的成熟股<br><span class="text-sm text-muted">輔助模型</span></td><td class="text-sm text-muted">以被 Capex 壓低的 TTM FCF 起算，強依賴「FCF 回升」假設</td></tr>
+          <tr><td><strong>Rule of 40</strong></td><td>$315</td><td class="num-neg">-4%</td><td><span class="badge badge-yellow">HOLD</span></td><td>高成長科技<br><span class="text-sm text-muted">輔助模型</span></td><td class="text-sm text-muted">營收成長 23% + FCF 利潤率 12% = 35 分（未達 40）</td></tr>
+          <tr><td><strong>EV/EBITDA</strong></td><td>$293</td><td class="num-neg">-11%</td><td><span class="badge badge-yellow">HOLD（偏空）</span></td><td>成熟獲利股<br><span class="text-sm text-muted">輔助模型</span></td><td class="text-sm text-muted">現值 22.5x vs 目標 20x；未反映 Cloud 未來 EBITDA</td></tr>
+          <tr><td><strong>EV/Revenue</strong></td><td>$264</td><td class="num-neg">-20%</td><td><span class="badge badge-red">SELL</span></td><td>成長股<br><span class="text-sm text-muted">輔助參考</span></td><td class="text-sm text-muted">現值 8.8x vs 歷史均值約 6–7x</td></tr>
+          <tr><td><strong>P/S 市銷率</strong></td><td>$253</td><td class="num-neg">-23%</td><td><span class="badge badge-red">SELL</span></td><td>成長股<br><span class="text-sm text-muted">輔助參考</span></td><td class="text-sm text-muted">現值 9.1x，是 10 年來最高區間</td></tr>
+          <tr><td><strong>FCF Yield</strong></td><td>$144</td><td class="num-neg">-56%</td><td><span class="badge badge-red">SELL（失真）</span></td><td>成熟穩健股<br><span class="text-sm text-muted">輔助參考</span></td><td class="text-sm text-muted">FCF 殖利率僅 1.3%；以 2025 年 FCF 算則為 $198</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-green" style="margin-top:16px">
+      <strong style="color:var(--green)">📌 如何解讀？</strong>
+      <p class="text-sm" style="margin-top:6px">
+        九個模型的中位數約 $293，均值約 $279；只有 Forward P/E 給出高於現價的合理價。
+        這不是因為 Alphabet 變差了，而是因為<strong>所有以「現金流」為基礎的模型都被 2026 年的資本支出高峰壓扁</strong>：
+        FCF 從 $73B 掉到 $53B（TTM），再過兩季可能接近零。
+        <br><br>
+        所以 GOOG 現在的估值邏輯是：<strong>「用 22x 本益比買一家營收成長 24%、但暫時沒有自由現金流的公司」</strong>。
+        若 2027–2028 年 Capex 增速放緩、FCF 回到 $100B+，現價明顯便宜（DCF 敏感度表顯示 Stage 1 成長 32% → $354）；若 Capex 持續狂飆，現價已經反映所有好消息。
+      </p>
+    </div>
+    <div style="margin-top:12px;font-size:12px;color:var(--muted)">
+      Reverse DCF 診斷：當前 EV $3,911B 隱含 Stage 1（前 5 年）FCF 年成長率約 <strong>+29.9%</strong>（Stage 2 +12%、終值 3.5%、WACC 9%）。<br>
+      → 市場押注 FCF 從 $53B 在 5 年內回升到 $195B 左右。以 2025 年 FCF $73B 為基準，等於 2030 年 FCF 需達 2025 年的 2.7 倍。
+    </div>
+  </div>
+
+  <!-- ══ 估值推算過程 ══ -->
+  <div class="section-title" style="margin-top:28px">估值推算過程（逐步計算）</div>
+  <p style="font-size:12px;color:var(--muted);margin-bottom:16px">
+    以下依「主要模型 → 輔助模型 → 診斷工具」順序說明各模型的計算步驟。輸入資料以 2026-09-09 收盤價與 Q2-26 財報（2026-06-30）為基準。
+    共用參數：股數 12.35B、淨現金 $144.3B、TTM 營收 $445.8B、TTM EBITDA $173.6B（營業利益 $147.6B + 折舊攤銷約 $26B）、TTM FCF $53.2B。
+  </p>
+
+  <!-- Primary 1: Forward P/E -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-primary">★ 主要模型 1</span>
+      <span class="model-name">Forward P/E — 前瞻本益比</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：有正 EPS 的成長股</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理股價 = 預估 EPS（下一財年）× 目標本益比<br>
+        <strong>邏輯：</strong>「我願意為這家公司每賺 1 塊錢付多少錢」。GOOG 過去十年前瞻 P/E 大多在 18–28x，中位數約 24x
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">輸入數值</div>
+          <table>
+            <tr><td>FY2027E EPS（分析師共識，已排除投資利得）</td><td>$14.68</td></tr>
+            <tr><td>目標 P/E（GOOG 十年前瞻中位數）</td><td>24x</td></tr>
+            <tr><td>現值前瞻 P/E（$328.38 ÷ $14.68）</td><td>22.4x</td></tr>
+            <tr><td>對照：FY2026E 核心 EPS</td><td>~$11.9（27.6x）</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div style="font-size:13px;font-family:monospace;color:var(--muted);margin-bottom:6px">$14.68 × 24x =</div>
+          <div class="res-value">$352</div>
+          <div class="res-signal"><span class="badge badge-green">BUY（小幅）</span> 現價低於合理價約 7%</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="sens plain" style="font-size:12px">
+          <thead><tr><th>目標 P/E →</th><th>20x</th><th>22x</th><th>24x</th><th>26x</th><th>28x</th></tr></thead>
+          <tbody>
+            <tr><td>EPS $13.0（保守：折舊吃掉成長）</td><td>$260</td><td>$286</td><td>$312</td><td>$338</td><td>$364</td></tr>
+            <tr><td>EPS $14.68（共識）</td><td>$294</td><td class="hit">$323</td><td class="hit">$352</td><td>$382</td><td>$411</td></tr>
+            <tr><td>EPS $15.89（Wolfe，樂觀）</td><td>$318</td><td>$350</td><td>$381</td><td>$413</td><td>$445</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="calc-note">
+        💡 <strong>敏感度：</strong>目標 P/E 每變動 1x，合理價變動約 $15。分析師目標價 $428 相當於「$15.9 EPS × 27x」，即同時押注樂觀 EPS 與樂觀倍數。<br>
+        Q1/Q2 GAAP EPS 不能拿來算本益比：TTM GAAP P/E 16.5x 看似便宜，其實是 SpaceX/Anthropic 帳面利得造成的假象。
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary 2: SOTP -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-story">★ 主要模型 2（故事型）</span>
+      <span class="model-name">SOTP — 分部加總估值</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：多事業體 + 大量非營運資產的集團</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理市值 = Σ（各事業獨立估值）+ 投資持股 + 淨現金 &nbsp;→&nbsp; ÷ 股數<br>
+        <strong>邏輯：</strong>Alphabet 不是一家公司，是「一台搜尋印鈔機 + 一家高速成長的雲公司 + 一家自駕公司 + 一檔創投基金」。把每塊分開算，避免用單一倍數混算
+      </div>
+      <div class="table-wrap" style="margin-bottom:12px">
+        <table class="plain wrap" style="font-size:12px">
+          <thead><tr><th>分部</th><th>估值基礎</th><th>熊市</th><th>基準</th><th>牛市</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Google Services</strong>（搜尋、YouTube、訂閱）</td><td>TTM 營業利益 ~$140B × (1−17% 稅) = 稅後 $116B × P/E</td><td>17x → $1,975B</td><td>20x → <strong>$2,324B</strong></td><td>22x → $2,556B</td></tr>
+            <tr><td><strong>Google Cloud</strong></td><td>2027E 營收 ~$140B × EV/Sales（AI 雲同業 6–10x）</td><td>$800B</td><td><strong>$1,100B</strong></td><td>$1,400B</td></tr>
+            <tr><td><strong>SpaceX + Anthropic 持股</strong></td><td>SpaceX $94B（市價）+ Anthropic 14% × 估值</td><td>$180B（IPO 後回落）</td><td><strong>$229B</strong>（$965B 估值）</td><td>$280B（$2T IPO）</td></tr>
+            <tr><td><strong>Waymo</strong></td><td>2026-02 募資投後估值 $126B（Alphabet 持股 ~80%+，此處全額計入）</td><td>$80B</td><td><strong>$126B</strong></td><td>$150B</td></tr>
+            <tr><td><strong>其他 Other Bets</strong></td><td>Verily、Calico、Isomorphic 等</td><td>$10B</td><td><strong>$20B</strong></td><td>$20B</td></tr>
+            <tr><td><strong>淨現金</strong></td><td>現金 $242.5B − 長期債務 $98.2B</td><td>$144B</td><td><strong>$144B</strong></td><td>$144B</td></tr>
+            <tr><td><strong>合計 ÷ 12.35B 股</strong></td><td></td><td><strong>$258</strong></td><td><strong style="color:var(--accent);font-size:14px">$319</strong></td><td><strong>$368</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">基準情境組成</div>
+          <table>
+            <tr><td>Google Services</td><td>$2,324B（59%）</td></tr>
+            <tr><td>Google Cloud</td><td>$1,100B（28%）</td></tr>
+            <tr><td>SpaceX + Anthropic</td><td>$229B（6%）</td></tr>
+            <tr><td>Waymo + Other Bets</td><td>$146B（4%）</td></tr>
+            <tr><td>淨現金</td><td>$144B（4%）</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>合計市值</td><td>$3,943B</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果（基準）</div>
+          <div class="res-value">$319</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD</span> 現價 $328，接近基準值；牛市情境 $368</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>SOTP 顯示市場對 Alphabet 的定價「沒有集團折價、也沒有 AI 溢價」。Cloud 每多值 $100B，每股多 $8；Anthropic 若以 $2T 上市，每股多約 $4。
+        最大的變數仍是 Services 的倍數：搜尋若被重新定價為「AI 受益者」給 25x，合理價立刻升到 $360+。
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary 3: PEG -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-primary">★ 主要模型 3</span>
+      <span class="model-name">PEG Ratio — 成長調整本益比</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：高成長股，Peter Lynch 發明</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>PEG = 現值 P/E ÷ EPS 成長率(%)；合理 P/E = 目標 PEG × 成長率；合理股價 = 合理 P/E × 預估 EPS<br>
+        <strong>邏輯：</strong>成長越快，理應享有更高本益比。PEG = 1 是 Lynch 定義的「公允價格」，&lt; 1 低估，&gt; 2 貴
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">輸入數值</div>
+          <table>
+            <tr><td>核心 EPS 3 年預估 CAGR（$11.2 → 2028E ~$18.5）</td><td>18%</td></tr>
+            <tr><td>目標 PEG（公允標準）</td><td>1.0x</td></tr>
+            <tr><td>FY2027E EPS</td><td>$14.68</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>合理 P/E = 1.0 × 18</td><td>18x</td></tr>
+            <tr><td>現值 PEG = 22.4x ÷ 18</td><td style="color:var(--yellow)"><strong>1.24x</strong></td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div style="font-size:13px;font-family:monospace;color:var(--muted);margin-bottom:6px">$14.68 × 18x =</div>
+          <div class="res-value">$264</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD</span> PEG 1.24，介於「公允」與「貴」之間</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>大型優質股（AAPL、MSFT）長期 PEG 多在 1.5–2.0；若給 GOOG 1.3x，合理價為 $344。
+        PEG 的弱點是 18% 成長率本身高度不確定：折舊高峰（2027 年 D&amp;A 可能 $50B+）會壓 EPS，TPU 外售則會拉 EPS。
+      </div>
+    </div>
+  </div>
+
+  <!-- Aux 1: DCF -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 1</span>
+      <span class="model-name">DCF — 兩階段折現現金流</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：FCF 為正的成熟股（最複雜，最依賴假設）</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理股價 = (未來 10 年 FCF 現值總和 + 終值現值 + 淨現金) ÷ 股數<br>
+        <strong>前提：</strong>TTM FCF = $53.2B（為正，但處於 Capex 高峰的「谷底」；2025 年為 $73.3B）<br>
+        <strong>核心假設：</strong>Stage 1 高成長 = FCF 從谷底回升（OCF 年增 ~20% + Capex 增速放緩），非營收成長
+      </div>
+      <div class="calc-input" style="margin-bottom:12px">
+        <div class="ci-title">輸入假設（基準情境）</div>
+        <table>
+          <tr><td>基準 FCF（TTM）</td><td>$53.2B</td></tr>
+          <tr><td>Stage 1 FCF 成長率（第 1–5 年，回升期）</td><td>+28% / 年</td></tr>
+          <tr><td>Stage 2 FCF 成長率（第 6–10 年）</td><td>+12% / 年</td></tr>
+          <tr><td>終值永續成長率</td><td>3.5%</td></tr>
+          <tr><td>折現率 WACC（AA+ 信評、大型股）</td><td>9%</td></tr>
+          <tr><td>淨現金</td><td>+$144.3B</td></tr>
+          <tr><td>總股數</td><td>12.35B 股</td></tr>
+        </table>
+      </div>
+      <div style="overflow-x:auto;margin-bottom:12px">
+        <table class="dcf-table">
+          <thead><tr><th>年度</th><th>FCF（預測）</th><th>折現因子 1/(1.09)^t</th><th>FCF 現值（PV）</th><th>階段</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>$68.1B</td><td>0.9174</td><td>$62.5B</td><td>Stage 1 +28%</td></tr>
+            <tr><td>2</td><td>$87.2B</td><td>0.8417</td><td>$73.4B</td><td>Stage 1 +28%</td></tr>
+            <tr><td>3</td><td>$111.6B</td><td>0.7722</td><td>$86.2B</td><td>Stage 1 +28%</td></tr>
+            <tr><td>4</td><td>$142.8B</td><td>0.7084</td><td>$101.2B</td><td>Stage 1 +28%</td></tr>
+            <tr><td>5</td><td>$182.8B</td><td>0.6499</td><td>$118.8B</td><td>Stage 1 +28%</td></tr>
+            <tr class="stage2"><td>6</td><td>$204.7B</td><td>0.5963</td><td>$122.1B</td><td>Stage 2 +12%</td></tr>
+            <tr class="stage2"><td>7</td><td>$229.3B</td><td>0.5470</td><td>$125.4B</td><td>Stage 2 +12%</td></tr>
+            <tr class="stage2"><td>8</td><td>$256.8B</td><td>0.5019</td><td>$128.9B</td><td>Stage 2 +12%</td></tr>
+            <tr class="stage2"><td>9</td><td>$287.6B</td><td>0.4604</td><td>$132.4B</td><td>Stage 2 +12%</td></tr>
+            <tr class="stage2"><td>10</td><td>$322.1B</td><td>0.4224</td><td>$136.1B</td><td>Stage 2 +12%</td></tr>
+            <tr class="tv-row"><td colspan="2">終值 TV = $322.1B × 1.035 ÷ (0.09 − 0.035) = $6,062B</td><td>0.4224</td><td>$2,561B</td><td>Terminal Value</td></tr>
+            <tr class="total-row"><td colspan="3" style="text-align:right">企業價值（EV）現值總和</td><td>$3,648B</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">現值組成比例</div>
+          <table>
+            <tr><td>Stage 1 合計（第 1–5 年）</td><td>$442B <span style="color:var(--muted)">12%</span></td></tr>
+            <tr><td>Stage 2 合計（第 6–10 年）</td><td>$645B <span style="color:var(--muted)">18%</span></td></tr>
+            <tr><td>終值 PV</td><td style="color:#e53e3e"><strong>$2,561B <span style="color:var(--muted)">70%</span></strong></td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>加：淨現金</td><td>+$144B</td></tr>
+            <tr><td>股權價值合計</td><td><strong>$3,792B</strong></td></tr>
+            <tr><td>÷ 12.35B 股</td><td>＝</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value">$307</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD</span> 現價高於合理價約 7%</div>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-top:8px">
+        <table class="sens plain" style="font-size:12px">
+          <thead><tr><th>WACC ↓ / Stage 1 成長 →</th><th>+20%</th><th>+25%</th><th>+28%</th><th>+32%</th></tr></thead>
+          <tbody>
+            <tr><td>8.0%</td><td>$284</td><td>$343</td><td>$383</td><td>$442</td></tr>
+            <tr><td>8.5%</td><td>$253</td><td>$306</td><td>$341</td><td>$394</td></tr>
+            <tr><td>9.0%（基準）</td><td>$229</td><td>$275</td><td class="hit">$307</td><td>$354</td></tr>
+            <tr><td>10.0%</td><td>$191</td><td>$229</td><td>$255</td><td>$294</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="calc-warn">
+        ⚠️ <strong>DCF 最大風險：70% 的價值來自終值。</strong>而且這個模型的 Stage 1「+28%」不是營收成長，是「FCF 從 Capex 谷底回升」。
+        若 2027 年 Capex 再加 $50B 而 OCF 只增 $40B，第 1–2 年 FCF 會繼續下滑，整條曲線往右平移，合理價可能只剩 $230–250。
+        反之若 2027 年 Capex 增速放緩至 +15%，FCF 可能在兩年內回到 $120B，合理價升至 $380+。
+      </div>
+    </div>
+  </div>
+
+  <!-- Aux 2: Rule of 40 -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 2</span>
+      <span class="model-name">Rule of 40 — 高成長健康度指標</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：SaaS / 高成長科技（隱含 P/S 估值）</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>R40 分數 = 營收成長率(%) + FCF 利潤率(%) &nbsp;→&nbsp; 隱含合理 P/S = R40 × 0.25<br>
+        <strong>邏輯：</strong>成長快 + 現金流強的公司理應享有更高 P/S。分數越高，市場溢價越合理
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>FY2026E 營收 YoY 成長率</td><td>+23%</td></tr>
+            <tr><td>FCF 利潤率 = $53.2B ÷ $445.8B</td><td>11.9%</td></tr>
+            <tr><td>R40 分數 = 23 + 12</td><td style="color:var(--yellow)"><strong>35 分</strong></td></tr>
+            <tr><td>評級（≥40 健康、≥60 頂尖）</td><td><span class="badge badge-yellow">略低於門檻</span></td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>隱含合理 P/S = 35 × 0.25</td><td><strong>8.7x</strong></td></tr>
+            <tr><td>合理市值 = $445.8B × 8.7</td><td>$3,893B</td></tr>
+            <tr><td>÷ 12.35B 股</td><td>＝</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value">$315</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD</span> 與現價相差 -4%</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>2025 年 Alphabet 的 R40 = 14 + 18 = 32；2026 年營收加速但 FCF 利潤率腰斬，分數反而差不多。
+        若 FCF 利潤率回到 25%（2027–28 年 Capex 放緩），R40 = 48 → 隱含 P/S 12x → 合理價 $433，與分析師目標價幾乎一致。
+        換句話說：<strong>分析師的 $428 目標價，本質上就是在押「FCF 利潤率正常化」</strong>。
+      </div>
+    </div>
+  </div>
+
+  <!-- Aux 3: EV/EBITDA -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 3</span>
+      <span class="model-name">EV/EBITDA — 企業價值倍數</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：排除負債與折舊差異的比較</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理 EV = TTM EBITDA × 目標倍數 &nbsp;→&nbsp; 合理股價 = (合理 EV + 淨現金) ÷ 股數<br>
+        <strong>EBITDA：</strong>稅前息前折舊攤銷前獲利。對 Alphabet 特別重要——2026 年折舊暴增，EBITDA 比營業利益更能看出「本業現金獲利力」
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>TTM 營業利益 $147.6B + D&amp;A ~$26B = EBITDA</td><td>$173.6B</td></tr>
+            <tr><td>× 目標倍數（超大型科技股均值）</td><td>20x</td></tr>
+            <tr><td>= 合理 EV</td><td>$3,472B</td></tr>
+            <tr><td>+ 淨現金</td><td>+$144B</td></tr>
+            <tr><td>= 合理股權價值</td><td>$3,616B</td></tr>
+            <tr><td>÷ 12.35B 股</td><td>＝</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>現值 EV/EBITDA = $3,911B ÷ $173.6B</td><td style="color:var(--yellow)">22.5x</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value">$293</div>
+          <div class="res-signal"><span class="badge badge-yellow">HOLD（偏空）</span> 現值 22.5x 略高於目標 20x</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>目標倍數 18x → $265、22x → $321。若用 2027E EBITDA（營業利益 ~$185B + D&amp;A ~$45B = $230B）× 18x，合理價升至約 $347。
+        這個模型與 Forward P/E 的差距，就是「現在 vs 一年後」的差距。
+      </div>
+    </div>
+  </div>
+
+  <!-- Aux 4: EV/Revenue & P/S -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 4 + 5</span>
+      <span class="model-name">EV/Revenue 與 P/S 市銷率</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：損益表暫時失真時的營收基礎估值</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理 EV = TTM 營收 × 目標倍數 → (合理 EV + 淨現金) ÷ 股數；P/S 則直接以市值 ÷ 營收<br>
+        <strong>優點：</strong>不受帳面利得、折舊政策影響；缺點：無法區分高利潤率與低利潤率的營收
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>TTM 營收</td><td>$445.8B</td></tr>
+            <tr><td>× 目標倍數（GOOG 十年 P/S 均值約 6x，AI 期給 7x）</td><td>7x</td></tr>
+            <tr><td>= 合理 EV</td><td>$3,121B</td></tr>
+            <tr><td>EV/Revenue：+ 淨現金 $144B ÷ 12.35B</td><td>$264</td></tr>
+            <tr><td>P/S：$3,121B ÷ 12.35B</td><td>$253</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>現值 P/S ／ EV/Revenue</td><td style="color:var(--red)">9.1x ／ 8.8x ⚠️</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value" style="color:var(--red)">$253 – $264</div>
+          <div class="res-signal"><span class="badge badge-red">SELL</span> 現值倍數處於十年高檔</div>
+        </div>
+      </div>
+      <div class="calc-note">
+        💡 <strong>解讀：</strong>P/S 9x 是 2021 年以來最高。合理化的理由只有一個：營收組合正在向高成長的 Cloud 傾斜（Cloud 佔比 14% → 21%），
+        市場願意為「成長中的營收」付更高倍數。若以 FY2027E 營收 $585.6B 計算，前瞻 P/S 降至 6.9x，回到歷史均值上緣。
+      </div>
+    </div>
+  </div>
+
+  <!-- Aux 6: FCF Yield -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-aux">輔助模型 6</span>
+      <span class="model-name">FCF Yield — 自由現金流殖利率</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">適用：成熟穩健股（本次明顯失真，列出以示警）</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>公式：</strong>合理市值 = TTM FCF ÷ 目標殖利率 &nbsp;→&nbsp; ÷ 股數<br>
+        <strong>邏輯：</strong>把公司當成一張債券：每年真正產生的現金，除以我要求的報酬率
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">推算步驟</div>
+          <table>
+            <tr><td>TTM FCF</td><td>$53.2B</td></tr>
+            <tr><td>÷ 目標殖利率（大型科技股）</td><td>3.0%</td></tr>
+            <tr><td>= 合理市值</td><td>$1,773B</td></tr>
+            <tr><td>÷ 12.35B 股</td><td>$144</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>對照：以 2025 年 FCF $73.3B 計</td><td>$198</td></tr>
+            <tr><td>現值 FCF Yield</td><td style="color:var(--red)">1.3% ⚠️</td></tr>
+          </table>
+        </div>
+        <div class="calc-result">
+          <div class="res-label">計算結果</div>
+          <div class="res-value" style="color:var(--red)">$144</div>
+          <div class="res-signal"><span class="badge badge-red">SELL（失真）</span> 反映 Capex 高峰，非常態</div>
+        </div>
+      </div>
+      <div class="calc-warn">
+        ⚠️ 這個模型告訴你的不是「GOOG 只值 $144」，而是「<strong>現在買 GOOG 的人，完全不是為了眼前的現金流</strong>」。
+        2024 年 GOOG 的 FCF Yield 約 3.5%，是當時最便宜的大型科技股之一；兩年後降到 1.3%，估值支撐從「現金流」換成了「成長故事」。
+      </div>
+    </div>
+  </div>
+
+  <!-- Diagnostic: Reverse DCF -->
+  <div class="calc-card">
+    <div class="calc-header">
+      <span class="model-rank rank-diag">診斷工具</span>
+      <span class="model-name">Reverse DCF — 反推市場隱含成長預期</span>
+      <span style="font-size:11px;color:var(--muted);margin-left:auto">診斷用：問「市場預期多少成長，才撐得起現在股價」</span>
+    </div>
+    <div class="calc-body">
+      <div class="formula-box">
+        <strong>做法：</strong>把現有 EV 代入 DCF，反解「Stage 1 需要多少 FCF 成長率，才能讓 DCF 合理股價 = 現價」<br>
+        <strong>用途：</strong>不是問「值多少」，而是問「市場在賭什麼？」
+      </div>
+      <div class="calc-steps">
+        <div class="calc-input">
+          <div class="ci-title">計算過程（二分搜尋法）</div>
+          <table>
+            <tr><td>當前市值</td><td>$4,055B</td></tr>
+            <tr><td>− 淨現金</td><td>−$144B</td></tr>
+            <tr><td>隱含 EV（目標）</td><td>$3,911B</td></tr>
+            <tr style="border-top:1px solid var(--border)"><td>固定假設：Stage 2 成長</td><td>+12%</td></tr>
+            <tr><td>固定假設：WACC / 終值成長</td><td>9% / 3.5%</td></tr>
+            <tr><td>求解：使 DCF EV = $3,911B 的 Stage 1 成長率</td><td style="color:var(--accent)"><strong>+29.9%</strong></td></tr>
+            <tr><td>隱含第 5 年 FCF</td><td>~$197B</td></tr>
+          </table>
+        </div>
+        <div class="calc-result" style="background:linear-gradient(135deg,#faf5ff,#e9d8fd)">
+          <div class="res-label">市場隱含 Stage 1 FCF 成長率</div>
+          <div class="res-value" style="color:#553c9a">+29.9%</div>
+          <div class="res-signal" style="font-size:12px">5 年後 FCF 需達 ~$197B（2025 年的 2.7 倍）</div>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:10px">
+        <div class="note-green">
+          <strong style="color:var(--green)">✅ 樂觀情境：隱含成長可達</strong><br>
+          若 OCF 維持年增 18–20%（2031 年約 $450B）、Capex 在 2028 年後持平於 $250B，FCF 在 2031 年約 $200B，剛好符合市場隱含值。這需要 Cloud backlog 如期兌現 + TPU 外售放量。
+        </div>
+        <div class="note-red">
+          <strong style="color:var(--red)">⚠️ 悲觀情境：AI 軍備競賽不停</strong><br>
+          若超大型雲廠陷入「誰先停止投資誰輸」的囚徒困境，Capex 每年 +20% 追著 OCF 跑，FCF 長期停在 $50–80B，Reverse DCF 顯示股價有 30–40% 下修空間（$200–230）。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Summary Table -->
+  <div class="card" style="margin-top:4px">
+    <h2><span class="icon">📊</span> 各模型合理價彙整 × 現價對比</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>模型</th><th>類型</th><th>合理股價</th><th>vs 現價 $328.38</th><th>核心假設</th><th>訊號</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Forward P/E</strong></td><td><span class="badge badge-blue">主要</span></td><td>$352</td><td class="num-pos">+7%</td><td>FY2027E EPS $14.68 × 24x</td><td><span class="badge badge-green">BUY（小幅）</span></td></tr>
+          <tr><td><strong>SOTP</strong></td><td><span class="badge badge-red">主要 · 故事型</span></td><td>$319（$258–368）</td><td class="num-neg">-3%</td><td>Services 20x + Cloud $1.1T + 持股 + 淨現金</td><td><span class="badge badge-yellow">HOLD</span></td></tr>
+          <tr><td><strong>PEG Ratio</strong></td><td><span class="badge badge-blue">主要</span></td><td>$264</td><td class="num-neg">-20%</td><td>EPS CAGR 18% × PEG 1.0x</td><td><span class="badge badge-yellow">HOLD</span></td></tr>
+          <tr><td>DCF 兩階段</td><td><span class="badge badge-green">輔助</span></td><td>$307</td><td class="num-neg">-7%</td><td>FCF +28%→+12%，WACC 9%</td><td><span class="badge badge-yellow">HOLD</span></td></tr>
+          <tr><td>Rule of 40</td><td><span class="badge badge-green">輔助</span></td><td>$315</td><td class="num-neg">-4%</td><td>R40=35，隱含 P/S 8.7x</td><td><span class="badge badge-yellow">HOLD</span></td></tr>
+          <tr><td>EV/EBITDA</td><td><span class="badge badge-green">輔助</span></td><td>$293</td><td class="num-neg">-11%</td><td>TTM EBITDA $174B × 20x</td><td><span class="badge badge-yellow">HOLD（偏空）</span></td></tr>
+          <tr><td>EV/Revenue</td><td><span class="badge badge-green">輔助</span></td><td>$264</td><td class="num-neg">-20%</td><td>TTM Rev $446B × 7x</td><td><span class="badge badge-red">SELL</span></td></tr>
+          <tr><td>P/S</td><td><span class="badge badge-green">輔助</span></td><td>$253</td><td class="num-neg">-23%</td><td>TTM Rev × 7x</td><td><span class="badge badge-red">SELL</span></td></tr>
+          <tr><td>FCF Yield</td><td><span class="badge badge-green">輔助</span></td><td>$144</td><td class="num-neg">-56%</td><td>TTM FCF ÷ 3%（失真）</td><td><span class="badge badge-red">SELL</span></td></tr>
+          <tr style="background:#f7f0ff !important"><td>Reverse DCF</td><td><span class="badge badge-purple">診斷</span></td><td>—</td><td>—</td><td>市場隱含 FCF 5 年 CAGR +29.9%</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;font-size:12px;color:var(--muted)">
+      <strong>解讀建議：</strong>
+      以「現在的現金流」估值的模型集中在 $250–310；以「一年後的獲利」或「分部價值」估值的模型集中在 $320–370；分析師目標價 $428 則需要 FCF 利潤率正常化 + 樂觀倍數。<br>
+      <strong>保守估值區間：</strong> $250–$310 &nbsp;|&nbsp; <strong>基準區間：</strong> $310–$360 &nbsp;|&nbsp; <strong>樂觀區間：</strong> $360–$440 &nbsp;|&nbsp; <strong>現價位置：</strong> 保守與基準交界，略偏基準
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 6 ══════════════ -->
+  <div class="section-title" id="s6"><span class="step">工序 6</span>消息面與風險 — 2026 年夏天發生了什麼？</div>
+  <div class="card">
+    <h2><span class="icon">📰</span> 近期重要消息（2026 年 6–9 月）</h2>
+    <div class="news-item">
+      <div class="news-dot news-dot-green" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">✅ 正面｜9/2 廣告技術反壟斷案：法官駁回拆分 AdX</div>
+        <div class="news-body">Brinkema 法官拒絕 DOJ 全部三項結構性救濟（出售 AdX、開源 DFP 拍賣邏輯等），改採行為救濟。加上 2025 年搜尋案免售 Chrome，兩大拆分風險解除。<span class="badge badge-green" style="margin-left:4px">股價利多</span></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-green" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">✅ 正面｜9 月初 AI 動能回歸：Gemini 3.8 Flash + 資安模型，終結 2015 年以來最長月線連跌</div>
+        <div class="news-body">六週內第三款 Flash 模型，主打低價程式碼與企業任務（每百萬輸入 token $0.75）；另推政府/企業專用資安模型。8 月股價單月跌逾 10%，9 月首週反彈。<span class="badge badge-green" style="margin-left:4px">情緒轉正</span></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-red" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">⚠️ 負面｜7/22 Q2 財報：Capex 上修至 $195–205B、FCF 轉負、暫停庫藏股</div>
+        <div class="news-body">營收與 Cloud 大幅超預期，但市場聚焦資本支出第三度上修（$175–185B → $180–190B → $195–205B）、Q2 FCF −$5.9B、2027 年 Capex「顯著增加」。財報後股價下跌約 5%。<span class="badge badge-red" style="margin-left:4px">估值壓力</span></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-yellow" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">⚠️ 中性｜6/1 史上最大增資：$80B → 上修至 $90B，巴菲特認購 $10B</div>
+        <div class="news-body">結構：$15B 強制轉換特別股 + $15B 普通股公開發行 + $40B ATM 市場增發（Q3 起）+ Berkshire $10B（Class A $351.81 / Class C $348.20）。Berkshire 於 Q2 加碼至約 1.06 億股（約 $38B）。增資稀釋約 2%，但取得「巴菲特背書」。<span class="badge badge-yellow" style="margin-left:4px">稀釋 vs 背書</span></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-yellow" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">⚠️ 中性偏負面｜Gemini 3.5 Pro 跳票、Gemini 4 延至 Q4</div>
+        <div class="news-body">CEO 在 I/O 承諾 6 月推出 3.5 Pro，至 9 月仍未問世；Gemini 4 因預訓練問題延後。市場擔心 Google 在旗艦模型上落後 OpenAI 與 Anthropic。<span class="badge badge-yellow" style="margin-left:4px">執行風險</span></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-dot news-dot-blue" style="margin-top:4px"></div>
+      <div>
+        <div class="news-title">📅 關鍵節點｜Anthropic IPO（預期 10 月）與 10/27 Q3 財報</div>
+        <div class="news-body">Anthropic 年化營收據報逾 $65B、目標估值 $2T；Alphabet 14% 持股可望透明化。Q3 財報看點：Cloud 成長率能否維持 80%+、backlog 是否突破 $550B、2027 Capex 具體數字、FCF 是否連兩季為負。<span class="badge badge-blue" style="margin-left:4px">即將關鍵</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card" style="border-top:3px solid #38a169">
+      <h2><span class="icon">📈</span> 上行理由（Bull Case）</h2>
+      <ul class="bb-list bull">
+        <li>營收成長率從 +12% 加速到 +24%，且是 $4,500 億營收基期——全球獨一無二</li>
+        <li>Cloud 待執行訂單 $514B，是 TTM Cloud 營收 6.6 倍，2027 年營收能見度極高</li>
+        <li>TPU 是唯一量產外售的非 NVIDIA AI 晶片，Anthropic 100 萬顆 + Meta 合約，2027 年才開始認列</li>
+        <li>「AI 殺死搜尋」被證偽：搜尋營收 +17%，AI Overviews 廣告覆蓋率 3% → 25%</li>
+        <li>垂直整合（模型 + 晶片 + 資料中心 + 通路）= 單位算力成本最低</li>
+        <li>兩大反壟斷拆分風險已解除；巴菲特 $10B 背書</li>
+        <li>SpaceX + Anthropic 持股約 $230B，Anthropic IPO 後可能 $280B</li>
+        <li>前瞻 P/E 22x 低於 Microsoft、NVIDIA，是七巨頭中最便宜的 AI 平台</li>
+      </ul>
+    </div>
+    <div class="card" style="border-top:3px solid #e53e3e">
+      <h2><span class="icon">📉</span> 下行風險（Bear Case）</h2>
+      <ul class="bb-list bear">
+        <li><strong>FCF 歸零：</strong>2026 Capex $200B、2027 更高；FCF 20 年來首次為負，庫藏股暫停，改靠發債與增資</li>
+        <li><strong>折舊海嘯：</strong>$300B+ 的資料中心 4–6 年折舊，2027–2028 年每年 D&amp;A $50–60B，壓縮 EPS 成長</li>
+        <li><strong>稀釋：</strong>$90B 增資 + $15B 三年後強制轉換，股數增加 2–3%，逆轉多年來的庫藏股減少趨勢</li>
+        <li><strong>模型節奏：</strong>Gemini 3.5 Pro 跳票、Gemini 4 延期；若持續落後，Cloud 客戶可能轉向</li>
+        <li><strong>帳面利得反噬：</strong>Q2 $99B 利得來自 Anthropic 估值 $380B → $965B；IPO 後若回落，GAAP 將出現大額虧損</li>
+        <li><strong>客戶集中：</strong>Anthropic 同時是最大 TPU 客戶、Cloud 大客戶與持股標的，風險高度相關</li>
+        <li><strong>P/S 9x、FCF Yield 1.3%：</strong>傳統估值指標處於十年最貴，若成長放緩修正空間大</li>
+        <li><strong>剩餘監管：</strong>歐盟 DMA、DOJ 可能上訴、Play 商店抽成受限</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2><span class="icon">🔍</span> 特別專題：為什麼 GAAP EPS 不能直接用？</h2>
+    <div class="grid-2">
+      <div>
+        <table class="plain" style="font-size:12px">
+          <thead><tr><th>季度</th><th>GAAP EPS</th><th>投資利得（稅前）</th><th>核心 EPS（估）</th></tr></thead>
+          <tbody>
+            <tr><td>2026 Q1</td><td>$5.11</td><td>$37.7B（SpaceX、Anthropic 重估）</td><td>~$2.67</td></tr>
+            <tr><td>2026 Q2</td><td>$9.11</td><td>$99.0B（SpaceX IPO、Anthropic $965B）</td><td>$2.85</td></tr>
+            <tr><td>H1-26 合計</td><td>$14.22</td><td>$136.7B</td><td>~$5.52</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-yellow">
+        <strong>陷阱：</strong>看到「TTM P/E 16.5x」就覺得 GOOG 超便宜，是 2026 年最常見的錯誤。這些利得是<strong>未實現、不可重複、且會反向波動</strong>的。
+        正確做法：用核心 EPS 算本益比（29x TTM、22x 前瞻），再把持股當作資產「一次性」加回 SOTP。<br><br>
+        <strong>核心 EPS 估算方式：</strong>稅前利得 × (1 − 21%) ÷ 約 12.3B 股，從 GAAP EPS 扣除。與 LSEG 的「調整後 EPS」（Q2 $2.85）一致。
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 工序 7 ══════════════ -->
+  <div class="section-title" id="s7"><span class="step">工序 7</span>結論與觀察清單 — 投資人必讀</div>
+  <div class="card" style="background:linear-gradient(135deg,#f0fff4,#ebf8ff)">
+    <h2><span class="icon">💡</span> 綜合評估</h2>
+    <div class="grid-3" style="margin-bottom:16px">
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">現價 vs 主要模型（Fwd P/E、SOTP）</div>
+        <div style="font-size:18px;font-weight:700;color:var(--yellow)">大致合理</div>
+        <div class="text-sm text-muted">$328 vs $319–352</div>
+      </div>
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">成長動能評分</div>
+        <div style="font-size:18px;font-weight:700;color:var(--green)">極強</div>
+        <div class="text-sm text-muted">營收 +24%、Cloud +82%、backlog $514B</div>
+      </div>
+      <div style="text-align:center;padding:12px;background:white;border-radius:8px;border:1px solid var(--border)">
+        <div class="text-sm text-muted">現金流風險</div>
+        <div style="font-size:18px;font-weight:700;color:var(--red)">高（暫時性？）</div>
+        <div class="text-sm text-muted">FCF 轉負、Capex 2027 再增</div>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-bottom:14px">
+      <table class="wrap">
+        <thead><tr><th>12 個月情境</th><th>發生條件</th><th>FY2027E 核心 EPS</th><th>目標 P/E</th><th>目標價</th><th>vs 現價</th><th>主觀機率</th></tr></thead>
+        <tbody>
+          <tr><td><span class="badge badge-red">熊市</span></td><td class="text-sm">2027 Capex $260B+、FCF 持續≈0、Gemini 4 再延期、Anthropic IPO 後估值回落</td><td>$13.0</td><td>19x</td><td><strong>$250</strong></td><td class="num-neg">-24%</td><td>25%</td></tr>
+          <tr><td><span class="badge badge-yellow">基準</span></td><td class="text-sm">Cloud 維持 +60–80%、Capex 2027 +25%、FCF 2027 回到 $60–80B、Gemini 4 Q4 推出</td><td>$14.7</td><td>24x</td><td><strong>$352</strong></td><td class="num-pos">+7%</td><td>50%</td></tr>
+          <tr><td><span class="badge badge-green">牛市</span></td><td class="text-sm">TPU 外售 2027 認列 $20B+、Capex 增速放緩、FCF 利潤率回升、Anthropic 以 $2T 上市</td><td>$16.0</td><td>27x</td><td><strong>$432</strong></td><td class="num-pos">+32%</td><td>25%</td></tr>
+          <tr><td><strong>機率加權</strong></td><td colspan="3" class="text-sm">0.25 × 250 + 0.50 × 352 + 0.25 × 432</td><td></td><td><strong>$347</strong></td><td class="num-pos">+6%</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>一句話結論：</strong>GOOG 在 $328 是「合理價格買一個極強的成長故事，但要忍受 12–18 個月沒有自由現金流」。風險報酬比略偏正（機率加權 +6%），不是撿便宜，也不是泡沫。</p>
+    <p><strong>適合的投資人：</strong>看好 AI 基礎設施長線、能接受 FCF 暫時歸零與 20–25% 回撤、投資期 3 年以上者。相對其他 AI 平台股，GOOG 的前瞻本益比最低、資產最厚（淨現金 $144B + 持股 $230B）。</p>
+    <p><strong>不適合的投資人：</strong>依賴股利或庫藏股回饋、要求現金流估值支撐、或無法接受 GAAP EPS 大幅波動（持股重估）的保守投資人。</p>
+    <p><strong>操作觀察點：</strong></p>
+    <ul class="bb-list" style="font-size:13px">
+      <li style="padding-left:0">① <strong>10/27 Q3 財報</strong>：Cloud 成長率 ≥ 80% 且 backlog &gt; $550B → 多頭延續；若 Capex 2027 指引超過 $260B 而 backlog 增速放緩 → 重新評估</li>
+      <li style="padding-left:0">② <strong>FCF 轉折</strong>：連續兩季 FCF 為負屬可容忍；若 2027 Q1 仍為負且管理層無法給出「Capex 見頂」時點，故事轉弱</li>
+      <li style="padding-left:0">③ <strong>Gemini 4</strong>：Q4 前推出並在主要基準測試領先 → 消除「落後」折價；再延期 → 情緒風險</li>
+      <li style="padding-left:0">④ <strong>TPU 外售</strong>：2027 年首次揭露 TPU 硬體營收規模，是最可能的「正向驚喜」</li>
+      <li style="padding-left:0">⑤ <strong>技術面</strong>：$340 為財報後低點反彈以來的壓力（前瞻 P/E 約 23x）；$300 以下（前瞻 P/E 約 20x）為多數模型的合理下緣，屬分批布局區</li>
+    </ul>
+    <div style="background:rgba(214,158,46,0.1);border:1px solid #fbd38d;border-radius:6px;padding:10px;margin-top:8px;font-size:12px">
+      ⚠️ 現價已反映「Cloud 成長」與「反壟斷解除」兩項利多，尚未反映「FCF 正常化」與「TPU 外售」。<strong>建議策略：$300–330 分批，10/27 財報後依 Capex 指引決定加減碼。</strong>
+    </div>
+  </div>
+
+  <!-- ══════════════ 資料來源 ══════════════ -->
+  <div class="card" style="margin-top:16px">
+    <h2><span class="icon">🗂️</span> 資料來源與方法說明</h2>
+    <div class="grid-2 text-sm text-muted">
+      <div>
+        <strong>財報數據：</strong>Alphabet Q2-25 至 Q2-26 財報新聞稿與 10-Q（SEC EDGAR）、Alphabet IR 投影片、法說會逐字稿（Yahoo Finance、Investing.com）<br>
+        <strong>市場數據：</strong>Yahoo Finance、CNN Markets、companiesmarketcap（2026-09-09 收盤）<br>
+        <strong>分析師預估：</strong>S&amp;P Global / Visible Alpha 共識、Simply Wall St、Zacks、Wolfe Research（TipRanks 轉載）
+      </div>
+      <div>
+        <strong>新聞：</strong>CNBC、Bloomberg、TechCrunch、9to5Google、Motley Fool、Yahoo Finance、AdExchanger、Reuters 轉載<br>
+        <strong>估算項目：</strong>核心 EPS、Q1-26 Cloud 營業利益、TTM D&amp;A、Q3-26 營收預估、Services 營業利益、SOTP 各分部倍數均為本報告推估，非公司揭露<br>
+        <strong>工序：</strong>依 Full Story SOP v1.1 七步（商業模式 → 競爭格局 → 財務追蹤 → 成長引擎 → 多模型估值 → 消息與風險 → 結論）
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 新手名詞解釋 ══════════════ -->
+  <div class="glossary">
+    <h3>📖 新手名詞解釋 — 看不懂的詞彙在這裡找</h3>
+    <div class="glossary-grid">
+      <dl class="glossary-item"><dt>核心 EPS vs GAAP EPS</dt><dd>GAAP 是官方數字；核心是本報告剔除「持股重估利得」後的數字。2026 年 GOOG 兩者差距極大（Q2：$9.11 vs $2.85），估值一律用核心。</dd></dl>
+      <dl class="glossary-item"><dt>Capex（資本支出）</dt><dd>買資料中心、伺服器、晶片的錢。2026 年 Alphabet 預計花 $195–205B，是史上任何公司單年最高之一。</dd></dl>
+      <dl class="glossary-item"><dt>FCF（自由現金流）</dt><dd>營業現金流 − 資本支出 = 公司真正可以自由使用的現金。Q2-26 首次為負，代表花的比賺的多。</dd></dl>
+      <dl class="glossary-item"><dt>Backlog（待執行訂單）</dt><dd>客戶已簽約但尚未認列為營收的金額。Cloud backlog $514B 是「未來營收的存糧」。</dd></dl>
+      <dl class="glossary-item"><dt>TPU（張量處理器）</dt><dd>Google 自研的 AI 晶片，功能類似 NVIDIA GPU。第七代叫 Ironwood，2026 年開始賣給 Anthropic、Meta 等外部客戶。</dd></dl>
+      <dl class="glossary-item"><dt>SOTP（分部加總估值）</dt><dd>把集團拆成幾塊分別估值再加總。適合像 Alphabet 這種「搜尋 + 雲端 + 自駕 + 創投」的多元集團。</dd></dl>
+      <dl class="glossary-item"><dt>P/E（本益比）</dt><dd>股價 ÷ EPS。前瞻 P/E 22x = 為明年每 $1 獲利付 $22。GOOG 十年均值約 24x。</dd></dl>
+      <dl class="glossary-item"><dt>PEG</dt><dd>本益比 ÷ 成長率。1.0 = 公允，&gt; 2 = 貴。GOOG 現在 1.24。</dd></dl>
+      <dl class="glossary-item"><dt>EV/EBITDA</dt><dd>企業價值 ÷ 稅前息前折舊攤銷前獲利。排除折舊政策差異，2026 年折舊暴增時特別有用。</dd></dl>
+      <dl class="glossary-item"><dt>DCF / Reverse DCF</dt><dd>DCF：把未來現金流折算成今天的價值。Reverse DCF：反過來問「股價隱含多少成長」。</dd></dl>
+      <dl class="glossary-item"><dt>Rule of 40</dt><dd>營收成長率 + FCF 利潤率 ≥ 40 為健康。GOOG 現在 35 分，被 Capex 拉低。</dd></dl>
+      <dl class="glossary-item"><dt>強制轉換特別股</dt><dd>三年後必須轉成普通股的特別股。Alphabet 6 月發行 $15B，會在 2029 年稀釋股數。</dd></dl>
+      <dl class="glossary-item"><dt>ATM 增發</dt><dd>At-the-Market：公司在公開市場逐步賣新股。Alphabet 規劃 $40B，Q3 起執行，對股價形成溫和賣壓。</dd></dl>
+      <dl class="glossary-item"><dt>行為救濟 vs 結構救濟</dt><dd>結構 = 拆分公司（賣 Chrome、賣 AdX）；行為 = 改變做法（資料共享、禁獨家協議）。Google 兩案都只拿到行為救濟。</dd></dl>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    ⚠️ <strong>免責聲明：</strong>本報告為個人研究紀錄，僅供學習與參考使用，<strong>不構成任何投資建議</strong>。
+    所有估值模型均基於公開資料及假設，多項數字為推估值（已於文中標示），實際結果可能與預測有重大差異。投資有風險，入市前請自行評估風險承受能力。
+    報告日期：2026-09-10｜價格基準：2026-09-09 收盤 $328.38（GOOG）
+  </div>
+
+  <div style="text-align:center;padding:20px;font-size:11px;color:var(--muted)">
+    GOOG Alphabet 完整故事 Full Story · 2026-09-10 · 由 Claude Code 輔助生成
+  </div>
+
+</div>
+</body>
+</html>
